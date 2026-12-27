@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Fichiers fabriqués par les notebooks
+donnees/clients_propres.csv
+donnees/factures_propres.csv
+donnees/factures_modele.csv
+donnees/clients_segments.csv
