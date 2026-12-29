@@ -1,0 +1,181 @@
+client_id,pays,region,type_client,secteur,effectif,date_entree,mode_paiement,delai_paiement_jours
+C1201,Belgique,Wallonie,Artisan,Menuiserie,7,2027-01-03,Virement,30
+C1202,Belgique,Wallonie,Artisan,Menuiserie,4,2027-01-03,Virement,45
+C1203,Belgique,Wallonie,Artisan,Maçonnerie,1,2027-01-04,Virement,60
+C1204,Belgique,Wallonie,Artisan,Aménagement extérieur,4,2027-01-05,Virement,45
+C1205,Belgique,Wallonie,Artisan,Peinture et finitions,2,2027-01-05,Virement,45
+C1206,Belgique,Wallonie,Artisan,Électricité,4,2027-01-05,Prélèvement,30
+C1207,Belgique,Wallonie,Artisan,Peinture et finitions,4,2027-01-08,Prélèvement,30
+C1208,Belgique,Wallonie,Artisan,Peinture et finitions,9,2027-01-08,Virement,30
+C1209,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,7,2027-01-08,Virement,30
+C1210,Belgique,Flandre,Artisan,Électricité,7,2027-01-10,Virement,30
+C1211,Belgique,Wallonie,Artisan,Peinture et finitions,4,2027-01-12,Virement,30
+C1212,Belgique,Flandre,Artisan,Électricité,1,2027-01-13,Virement,30
+C1213,Belgique,Wallonie,Artisan,Menuiserie,6,2027-01-13,Virement,45
+C1214,Belgique,Flandre,Artisan,Toiture,7,2027-01-14,Virement,30
+C1215,Belgique,Flandre,Artisan,Maçonnerie,8,2027-01-16,Virement,30
+C1216,Belgique,Wallonie,Artisan,Menuiserie,7,2027-01-17,Virement,30
+C1217,Belgique,Flandre,Artisan,Aménagement extérieur,5,2027-01-17,Virement,30
+C1218,Belgique,Wallonie,Artisan,Plomberie et chauffage,1,2027-01-22,Prélèvement,30
+C1219,Belgique,Wallonie,Artisan,Plomberie et chauffage,3,2027-01-22,Virement,45
+C1220,Belgique,Wallonie,Artisan,Peinture et finitions,8,2027-01-23,Virement,60
+C1221,Belgique,Wallonie,Artisan,Maçonnerie,4,2027-01-23,Prélèvement,30
+C1222,Belgique,Wallonie,Artisan,Maçonnerie,2,2027-01-25,Virement,30
+C1223,Belgique,Wallonie,Artisan,Peinture et finitions,7,2027-01-26,Virement,60
+C1224,Belgique,Wallonie,Artisan,Peinture et finitions,1,2027-01-27,Virement,45
+C1225,Belgique,Wallonie,Artisan,Toiture,6,2027-01-28,Virement,30
+C1226,Belgique,Wallonie,Artisan,Maçonnerie,6,2027-01-28,Prélèvement,30
+C1227,Belgique,Wallonie,Artisan,Menuiserie,9,2027-01-29,Prélèvement,30
+C1228,Belgique,Wallonie,Artisan,Menuiserie,6,2027-01-31,Virement,60
+C1229,Belgique,Flandre,Artisan,Aménagement extérieur,8,2027-02-01,Virement,60
+C1230,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,8,2027-02-01,Prélèvement,60
+C1231,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2027-02-01,Virement,45
+C1232,Belgique,Wallonie,Artisan,Menuiserie,5,2027-02-01,Virement,30
+C1233,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,6,2027-02-02,Virement,45
+C1234,Belgique,Wallonie,Artisan,Menuiserie,2,2027-02-03,Virement,60
+C1235,Belgique,Bruxelles-Capitale,Artisan,Électricité,2,2027-02-03,Prélèvement,45
+C1236,Belgique,Wallonie,Artisan,Maçonnerie,1,2027-02-03,Virement,30
+C1237,Belgique,Wallonie,Artisan,Menuiserie,9,2027-02-03,Virement,30
+C1238,Belgique,Flandre,Artisan,Plomberie et chauffage,9,2027-02-05,Virement,30
+C1239,Belgique,Wallonie,Artisan,Maçonnerie,3,2027-02-07,Prélèvement,30
+C1240,Belgique,Flandre,Artisan,Maçonnerie,3,2027-02-10,Virement,60
+C1241,Belgique,Flandre,Artisan,Menuiserie,7,2027-02-10,Virement,30
+C1242,Belgique,Wallonie,Artisan,Aménagement extérieur,7,2027-02-10,Virement,45
+C1243,Belgique,Flandre,Artisan,Maçonnerie,3,2027-02-13,Virement,30
+C1244,Belgique,Flandre,Artisan,Maçonnerie,4,2027-02-15,Virement,45
+C1245,Belgique,Flandre,Artisan,Maçonnerie,2,2027-02-15,Prélèvement,30
+C1246,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2027-02-17,Virement,30
+C1247,Belgique,Flandre,Artisan,Maçonnerie,2,2027-02-19,Virement,30
+C1248,Belgique,Wallonie,Artisan,Menuiserie,1,2027-02-21,Virement,45
+C1249,Belgique,Bruxelles-Capitale,Artisan,Électricité,5,2027-02-26,Virement,60
+C1250,Belgique,Wallonie,Artisan,Aménagement extérieur,7,2027-02-27,Virement,45
+C1251,Belgique,Flandre,Artisan,Menuiserie,2,2027-02-27,Virement,60
+C1252,Belgique,Wallonie,Artisan,Maçonnerie,7,2027-02-28,Virement,30
+C1253,Belgique,Flandre,Artisan,Plomberie et chauffage,5,2027-03-01,Prélèvement,30
+C1254,Belgique,Flandre,Artisan,Menuiserie,6,2027-03-03,Prélèvement,30
+C1255,Belgique,Flandre,Artisan,Maçonnerie,8,2027-03-03,Carte,30
+C1256,Belgique,Wallonie,Artisan,Toiture,2,2027-03-04,Prélèvement,45
+C1257,Belgique,Wallonie,Artisan,Toiture,9,2027-03-06,Virement,30
+C1258,Belgique,Wallonie,Artisan,Menuiserie,8,2027-03-07,Virement,60
+C1259,Belgique,Wallonie,Artisan,Toiture,2,2027-03-09,Prélèvement,60
+C1260,Belgique,Wallonie,Artisan,Plomberie et chauffage,2,2027-03-09,Virement,30
+C1261,Belgique,Flandre,Artisan,Plomberie et chauffage,9,2027-03-10,Prélèvement,30
+C1262,Belgique,Wallonie,Artisan,Menuiserie,4,2027-03-10,Virement,45
+C1263,Belgique,Wallonie,Artisan,Électricité,2,2027-03-11,Virement,30
+C1264,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2027-03-11,Prélèvement,45
+C1265,Belgique,Flandre,Artisan,Maçonnerie,1,2027-03-12,Virement,30
+C1266,Belgique,Wallonie,Artisan,Plomberie et chauffage,8,2027-03-17,Virement,45
+C1267,Belgique,Wallonie,Artisan,Maçonnerie,7,2027-03-17,Virement,30
+C1268,Belgique,Bruxelles-Capitale,Artisan,Électricité,6,2027-03-19,Virement,30
+C1269,Belgique,Wallonie,Artisan,Aménagement extérieur,3,2027-03-19,Virement,45
+C1270,Belgique,Wallonie,Artisan,Toiture,6,2027-03-22,Virement,60
+C1271,Belgique,Wallonie,Artisan,Menuiserie,2,2027-03-23,Virement,45
+C1272,Belgique,Wallonie,Artisan,Électricité,4,2027-03-25,Virement,45
+C1273,Belgique,Wallonie,Artisan,Aménagement extérieur,8,2027-03-25,Prélèvement,30
+C1274,Belgique,Wallonie,Artisan,Menuiserie,7,2027-03-28,Virement,30
+C1275,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2027-03-29,Virement,60
+C1276,Belgique,Wallonie,Artisan,Menuiserie,4,2027-03-29,Virement,60
+C1277,Belgique,Flandre,Artisan,Plomberie et chauffage,5,2027-03-30,Prélèvement,45
+C1278,Belgique,Wallonie,Artisan,Toiture,1,2027-03-30,Virement,30
+C1279,Belgique,Flandre,Artisan,Plomberie et chauffage,4,2027-03-30,Prélèvement,45
+C1280,Belgique,Wallonie,Artisan,Maçonnerie,9,2027-03-31,Virement,30
+C1281,Belgique,Wallonie,Artisan,Aménagement extérieur,6,2027-03-31,Virement,30
+C1282,Belgique,Flandre,Artisan,Maçonnerie,4,2027-04-01,Virement,60
+C1283,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2027-04-02,Virement,30
+C1284,Belgique,Bruxelles-Capitale,Artisan,Peinture et finitions,6,2027-04-03,Prélèvement,30
+C1285,Belgique,Flandre,Artisan,Électricité,8,2027-04-06,Carte,60
+C1286,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,5,2027-04-06,Virement,30
+C1287,Belgique,Wallonie,Artisan,Toiture,8,2027-04-08,Virement,30
+C1288,Belgique,Wallonie,Artisan,Toiture,4,2027-04-09,Virement,30
+C1289,Belgique,Wallonie,Artisan,Maçonnerie,7,2027-04-10,Virement,30
+C1290,Belgique,Wallonie,Artisan,Menuiserie,7,2027-04-11,Virement,45
+C1291,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,9,2027-04-12,Virement,30
+C1292,Belgique,Wallonie,Artisan,Électricité,5,2027-04-12,Virement,30
+C1293,Belgique,Wallonie,Artisan,Maçonnerie,5,2027-04-13,Virement,45
+C1294,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,9,2027-04-14,Virement,30
+C1295,Belgique,Wallonie,Artisan,Toiture,8,2027-04-14,Carte,45
+C1296,Belgique,Wallonie,Artisan,Maçonnerie,7,2027-04-14,Virement,30
+C1297,Belgique,Flandre,Artisan,Électricité,5,2027-04-14,Virement,60
+C1298,Belgique,Flandre,Artisan,Aménagement extérieur,3,2027-04-15,Carte,30
+C1299,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,7,2027-04-15,Virement,30
+C1300,Belgique,Flandre,Artisan,Plomberie et chauffage,4,2027-04-18,Carte,60
+C1301,Belgique,Flandre,Artisan,Maçonnerie,2,2027-04-20,Virement,60
+C1302,Belgique,Wallonie,Artisan,Plomberie et chauffage,2,2027-04-20,Virement,30
+C1303,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,6,2027-04-24,Carte,30
+C1304,Belgique,Wallonie,Artisan,Électricité,3,2027-04-25,Prélèvement,45
+C1305,Belgique,Wallonie,Artisan,Toiture,3,2027-04-25,Virement,30
+C1306,Belgique,Flandre,Artisan,Maçonnerie,9,2027-04-26,Virement,30
+C1307,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,3,2027-04-28,Virement,45
+C1308,Belgique,Wallonie,Artisan,Aménagement extérieur,8,2027-04-28,Virement,30
+C1309,Belgique,Wallonie,Artisan,Électricité,5,2027-04-29,Carte,60
+C1310,Belgique,Flandre,Artisan,Électricité,7,2027-05-01,Virement,45
+C1311,Belgique,Wallonie,Artisan,Peinture et finitions,9,2027-05-02,Virement,45
+C1312,Belgique,Flandre,Artisan,Maçonnerie,7,2027-05-05,Virement,30
+C1313,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,1,2027-05-05,Prélèvement,60
+C1314,Belgique,Wallonie,Artisan,Menuiserie,5,2027-05-06,Virement,45
+C1315,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,3,2027-05-07,Prélèvement,45
+C1316,Belgique,Wallonie,Artisan,Toiture,6,2027-05-10,Virement,45
+C1317,Belgique,Wallonie,Artisan,Peinture et finitions,5,2027-05-12,Virement,30
+C1318,Belgique,Wallonie,Artisan,Menuiserie,5,2027-05-12,Virement,60
+C1319,Belgique,Flandre,Artisan,Maçonnerie,9,2027-05-13,Prélèvement,45
+C1320,Belgique,Flandre,Artisan,Maçonnerie,3,2027-05-13,Virement,60
+C1321,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2027-05-14,Virement,45
+C1322,Belgique,Wallonie,Artisan,Toiture,5,2027-05-15,Virement,60
+C1323,Belgique,Flandre,Artisan,Maçonnerie,7,2027-05-16,Virement,30
+C1324,Belgique,Flandre,Artisan,Maçonnerie,8,2027-05-17,Virement,30
+C1325,Belgique,Flandre,Artisan,Menuiserie,6,2027-05-17,Virement,30
+C1326,Belgique,Flandre,Artisan,Menuiserie,7,2027-05-17,Virement,30
+C1327,Belgique,Wallonie,Artisan,Maçonnerie,7,2027-05-20,Virement,45
+C1328,Belgique,Wallonie,Artisan,Plomberie et chauffage,6,2027-05-20,Virement,30
+C1329,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2027-05-21,Virement,30
+C1330,Belgique,Wallonie,Artisan,Maçonnerie,6,2027-05-22,Virement,60
+C1331,Belgique,Bruxelles-Capitale,Artisan,Peinture et finitions,4,2027-05-29,Prélèvement,45
+C1332,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,4,2027-05-31,Virement,45
+C1333,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,8,2027-06-02,Virement,45
+C1334,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,2,2027-06-05,Virement,30
+C1335,Belgique,Wallonie,Artisan,Maçonnerie,8,2027-06-06,Virement,45
+C1336,Belgique,Flandre,Artisan,Aménagement extérieur,4,2027-06-07,Virement,45
+C1337,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2027-06-07,Virement,45
+C1338,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2027-06-07,Prélèvement,30
+C1339,Belgique,Wallonie,Artisan,Maçonnerie,9,2027-06-08,Virement,30
+C1340,Belgique,Flandre,Artisan,Menuiserie,6,2027-06-10,Virement,45
+C1341,Belgique,Wallonie,Artisan,Toiture,4,2027-06-10,Virement,30
+C1342,Belgique,Flandre,Artisan,Maçonnerie,3,2027-06-11,Virement,45
+C1343,Belgique,Flandre,Artisan,Plomberie et chauffage,7,2027-06-12,Virement,30
+C1344,Belgique,Wallonie,Artisan,Toiture,9,2027-06-14,Virement,60
+C1345,Belgique,Wallonie,Artisan,Maçonnerie,7,2027-06-14,Virement,45
+C1346,Belgique,Flandre,Artisan,Maçonnerie,5,2027-06-14,Prélèvement,45
+C1347,Belgique,Wallonie,Artisan,Toiture,2,2027-06-16,Virement,60
+C1348,Belgique,Wallonie,Artisan,Menuiserie,8,2027-06-18,Virement,30
+C1349,Belgique,Bruxelles-Capitale,Artisan,Peinture et finitions,9,2027-06-20,Virement,45
+C1350,Belgique,Wallonie,Artisan,Menuiserie,1,2027-06-20,Virement,30
+C1351,Belgique,Flandre,Artisan,Menuiserie,5,2027-06-20,Virement,30
+C1352,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,1,2027-06-20,Virement,45
+C1353,Belgique,Wallonie,Artisan,Peinture et finitions,7,2027-06-21,Virement,60
+C1354,Belgique,Wallonie,Artisan,Électricité,2,2027-06-21,Virement,45
+C1355,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,7,2027-06-22,Virement,45
+C1356,Belgique,Wallonie,Artisan,Plomberie et chauffage,7,2027-06-24,Virement,30
+C1357,Belgique,Wallonie,Artisan,Plomberie et chauffage,6,2027-06-25,Carte,60
+C1358,Belgique,Bruxelles-Capitale,Artisan,Peinture et finitions,4,2027-06-25,Virement,30
+C1359,Belgique,Flandre,Artisan,Plomberie et chauffage,8,2027-06-26,Carte,45
+C1360,Belgique,Wallonie,Artisan,Peinture et finitions,9,2027-06-26,Carte,45
+C1361,Belgique,Bruxelles-Capitale,Artisan,Peinture et finitions,7,2027-06-27,Prélèvement,30
+C1362,Belgique,Wallonie,Artisan,Toiture,2,2027-06-27,Prélèvement,45
+C1363,Belgique,Flandre,Artisan,Maçonnerie,6,2027-06-28,Prélèvement,45
+C1364,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,8,2027-06-30,Virement,30
+C1365,Belgique,Flandre,Artisan,Plomberie et chauffage,8,2027-07-01,Virement,60
+C1366,Belgique,Wallonie,Artisan,Maçonnerie,5,2027-07-01,Prélèvement,30
+C1367,Belgique,Wallonie,Artisan,Menuiserie,5,2027-07-01,Virement,45
+C1368,Belgique,Wallonie,Artisan,Maçonnerie,3,2027-07-01,Virement,30
+C1369,Belgique,Flandre,Artisan,Aménagement extérieur,7,2027-07-02,Virement,45
+C1370,Belgique,Wallonie,Artisan,Maçonnerie,6,2027-07-02,Virement,30
+C1371,Belgique,Wallonie,Artisan,Menuiserie,8,2027-07-04,Virement,30
+C1372,Belgique,Flandre,Artisan,Aménagement extérieur,5,2027-07-05,Virement,30
+C1373,Belgique,Wallonie,Artisan,Électricité,4,2027-07-06,Virement,30
+C1374,Belgique,Wallonie,Artisan,Plomberie et chauffage,1,2027-07-07,Virement,30
+C1375,Belgique,Wallonie,Artisan,Maçonnerie,3,2027-07-09,Virement,30
+C1376,Belgique,Wallonie,Artisan,Maçonnerie,9,2027-07-14,Virement,30
+C1377,Belgique,Wallonie,Artisan,Aménagement extérieur,5,2027-07-15,Prélèvement,30
+C1378,Belgique,Wallonie,Artisan,Menuiserie,9,2027-07-18,Virement,45
+C1379,Belgique,Wallonie,Artisan,Toiture,5,2027-07-18,Carte,30
+C1380,Belgique,Flandre,Artisan,Maçonnerie,2,2027-07-19,Virement,30

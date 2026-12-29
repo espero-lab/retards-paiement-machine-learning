@@ -5,7 +5,11 @@ __pycache__/
 .DS_Store
 
 # Fichiers fabriqués par les notebooks
-donnees/clients_propres.csv
-donnees/factures_propres.csv
 donnees/factures_modele.csv
 donnees/clients_segments.csv
+
+# Fabriqués par le suivi et la mise en service
+mlflow.db
+mlruns/
+service/
+rapports/

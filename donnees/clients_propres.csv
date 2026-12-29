@@ -1,0 +1,1201 @@
+client_id,pays,region,type_client,secteur,effectif,date_entree,mode_paiement,delai_paiement_jours
+C0001,France,Normandie,Artisan,Électricité,3,2023-04-17,Virement,45
+C0002,Belgique,Wallonie,Entreprise,Électricité,20,2012-04-14,Virement,30
+C0003,Belgique,Wallonie,Artisan,Maçonnerie,8,2012-03-26,Virement,30
+C0004,France,Grand Est,Entreprise,Électricité,18,2017-11-29,Chèque,45
+C0005,Belgique,Flandre,Collectivité,Collectivité publique,55,2012-02-12,Virement,30
+C0006,Belgique,Wallonie,Artisan,Maçonnerie,8,2011-11-29,Virement,30
+C0007,Belgique,Flandre,Artisan,Maçonnerie,8,2014-02-28,Virement,30
+C0008,Belgique,Flandre,Collectivité,Collectivité publique,65,2025-01-20,Virement,30
+C0009,France,Hauts-de-France,Artisan,Menuiserie,4,2025-12-26,Virement,30
+C0010,Belgique,Wallonie,Artisan,Inconnu,9,2026-05-01,Virement,30
+C0011,France,Grand Est,Collectivité,Collectivité publique,145,2023-02-07,Virement,30
+C0012,France,Hauts-de-France,Collectivité,Collectivité publique,47,2010-01-12,Virement,30
+C0013,France,Normandie,Artisan,Inconnu,8,2021-08-19,Virement,45
+C0014,France,Grand Est,Entreprise,Menuiserie,63,2011-09-02,Virement,30
+C0015,France,Hauts-de-France,Entreprise,Aménagement extérieur,13,2019-04-23,Virement,60
+C0016,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,5,2011-06-06,Virement,30
+C0017,Belgique,Wallonie,Entreprise,Toiture,22,2021-10-30,Virement,45
+C0018,France,Grand Est,Entreprise,Peinture et finitions,15,2024-09-20,Prélèvement,30
+C0019,France,Île-de-France,Entreprise,Maçonnerie,22,2009-12-17,Virement,30
+C0020,Belgique,Wallonie,Artisan,Maçonnerie,9,2010-09-11,Virement,30
+C0021,Belgique,Wallonie,Entreprise,Maçonnerie,12,2009-01-19,Virement,60
+C0022,France,Île-de-France,Entreprise,Menuiserie,23,2015-09-17,Virement,30
+C0023,France,Hauts-de-France,Entreprise,Plomberie et chauffage,19,2010-11-01,Virement,30
+C0024,France,Île-de-France,Entreprise,Peinture et finitions,37,2009-02-03,Virement,60
+C0025,Belgique,Bruxelles-Capitale,Entreprise,Peinture et finitions,53,2010-09-19,Virement,30
+C0026,Belgique,Wallonie,Entreprise,Maçonnerie,16,2025-05-20,Virement,30
+C0027,France,Hauts-de-France,Artisan,Aménagement extérieur,2,2008-10-21,Virement,45
+C0028,France,Île-de-France,Artisan,Peinture et finitions,7,2024-04-09,Virement,30
+C0029,Belgique,Wallonie,Artisan,Maçonnerie,4,2022-08-06,Virement,30
+C0030,Belgique,Flandre,Artisan,Maçonnerie,4,2012-02-27,Virement,30
+C0031,Belgique,Wallonie,Collectivité,Collectivité publique,47,2016-11-04,Virement,30
+C0032,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,8,2023-12-14,Virement,30
+C0033,Belgique,Flandre,Artisan,Maçonnerie,6,2026-04-04,Virement,45
+C0034,France,Hauts-de-France,Artisan,Maçonnerie,5,2023-09-17,Virement,30
+C0035,Belgique,Flandre,Artisan,Peinture et finitions,5,2011-02-09,Virement,30
+C0036,France,Île-de-France,Entreprise,Peinture et finitions,58,2010-08-01,Virement,30
+C0037,France,Hauts-de-France,Artisan,Toiture,6,2023-01-15,Chèque,60
+C0038,France,Île-de-France,Artisan,Aménagement extérieur,6,2026-06-03,Prélèvement,30
+C0039,France,Île-de-France,Artisan,Maçonnerie,7,2021-03-30,Virement,45
+C0040,Belgique,Wallonie,Collectivité,Collectivité publique,58,2021-08-02,Virement,30
+C0041,France,Hauts-de-France,Entreprise,Toiture,19,2008-12-31,Chèque,30
+C0042,France,Normandie,Artisan,Inconnu,9,2020-08-04,Virement,30
+C0043,France,Normandie,Artisan,Maçonnerie,2,2024-07-12,Virement,45
+C0044,France,Île-de-France,Entreprise,Menuiserie,12,2017-01-04,Virement,45
+C0045,France,Hauts-de-France,Entreprise,Peinture et finitions,17,2011-09-08,Virement,30
+C0046,Belgique,Wallonie,Entreprise,Maçonnerie,14,2024-02-22,Virement,60
+C0047,France,Île-de-France,Collectivité,Collectivité publique,90,2017-02-08,Virement,30
+C0048,France,Île-de-France,Collectivité,Collectivité publique,46,2023-06-27,Virement,30
+C0049,Belgique,Flandre,Entreprise,Menuiserie,17,2018-08-07,Virement,30
+C0050,France,Normandie,Entreprise,Inconnu,37,2024-05-28,Virement,45
+C0051,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2018-09-30,Virement,30
+C0052,France,Grand Est,Artisan,Maçonnerie,3,2016-06-09,Virement,45
+C0053,France,Île-de-France,Artisan,Électricité,3,2012-07-02,Chèque,60
+C0054,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,5,2021-01-17,Virement,60
+C0055,Belgique,Wallonie,Artisan,Maçonnerie,5,2013-10-23,Virement,30
+C0056,Belgique,Wallonie,Artisan,Maçonnerie,1,2017-12-31,Carte,30
+C0057,Belgique,Wallonie,Entreprise,Inconnu,53,2015-11-20,Virement,30
+C0058,Belgique,Flandre,Artisan,Inconnu,3,2008-06-19,Virement,60
+C0059,Belgique,Bruxelles-Capitale,Entreprise,Plomberie et chauffage,21,2014-09-19,Prélèvement,45
+C0060,France,Île-de-France,Artisan,Aménagement extérieur,1,2019-05-01,Chèque,45
+C0061,Belgique,Bruxelles-Capitale,Entreprise,Aménagement extérieur,22,2010-05-20,Virement,60
+C0062,France,Hauts-de-France,Artisan,Maçonnerie,3,2010-11-21,Virement,30
+C0063,France,Grand Est,Entreprise,Aménagement extérieur,17,2024-09-30,Chèque,45
+C0064,Belgique,Wallonie,Entreprise,Électricité,29,2023-06-01,Virement,30
+C0065,Belgique,Wallonie,Entreprise,Maçonnerie,21,2021-12-07,Virement,30
+C0066,Belgique,Wallonie,Artisan,Électricité,4,2008-06-02,Carte,45
+C0067,France,Grand Est,Entreprise,Menuiserie,16,2013-08-20,Carte,60
+C0068,Belgique,Wallonie,Artisan,Peinture et finitions,2,2020-09-16,Virement,30
+C0069,Belgique,Flandre,Entreprise,Maçonnerie,40,2010-05-23,Virement,30
+C0070,France,Normandie,Collectivité,Collectivité publique,64,2014-10-09,Virement,30
+C0071,France,Hauts-de-France,Entreprise,Peinture et finitions,32,2021-08-11,Chèque,30
+C0072,France,Hauts-de-France,Entreprise,Maçonnerie,14,2014-08-22,Virement,60
+C0073,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,16,2015-03-27,Virement,30
+C0074,France,Grand Est,Collectivité,Collectivité publique,71,2010-12-27,Virement,30
+C0075,France,Hauts-de-France,Artisan,Plomberie et chauffage,5,2016-02-22,Virement,30
+C0076,France,Normandie,Artisan,Plomberie et chauffage,4,2015-08-15,Virement,45
+C0077,France,Hauts-de-France,Entreprise,Maçonnerie,46,2021-10-17,Prélèvement,30
+C0078,France,Île-de-France,Artisan,Menuiserie,1,2020-04-16,Virement,30
+C0079,France,Normandie,Artisan,Aménagement extérieur,8,2024-11-30,Carte,45
+C0080,France,Hauts-de-France,Artisan,Maçonnerie,2,2025-08-13,Prélèvement,45
+C0081,Belgique,Flandre,Artisan,Aménagement extérieur,5,2016-03-12,Virement,45
+C0082,France,Hauts-de-France,Entreprise,Maçonnerie,22,2018-06-17,Virement,30
+C0083,France,Hauts-de-France,Artisan,Électricité,8,2024-10-15,Chèque,45
+C0084,France,Normandie,Entreprise,Peinture et finitions,14,2024-09-13,Chèque,60
+C0085,France,Hauts-de-France,Artisan,Plomberie et chauffage,1,2012-05-15,Chèque,45
+C0086,Belgique,Flandre,Artisan,Peinture et finitions,4,2025-01-01,Virement,30
+C0087,France,Hauts-de-France,Artisan,Maçonnerie,5,2014-02-24,Virement,45
+C0088,France,Hauts-de-France,Entreprise,Menuiserie,84,2024-08-25,Virement,30
+C0089,France,Grand Est,Entreprise,Maçonnerie,29,2013-08-10,Virement,30
+C0090,France,Grand Est,Artisan,Toiture,5,2022-03-27,Virement,60
+C0091,France,Grand Est,Entreprise,Menuiserie,22,2023-08-09,Virement,45
+C0092,Belgique,Wallonie,Entreprise,Inconnu,25,2010-12-26,Virement,45
+C0093,Belgique,Flandre,Entreprise,Peinture et finitions,15,2008-04-23,Virement,45
+C0094,France,Île-de-France,Entreprise,Maçonnerie,15,2014-07-10,Carte,45
+C0095,France,Hauts-de-France,Entreprise,Menuiserie,12,2012-10-26,Virement,30
+C0096,Belgique,Flandre,Artisan,Toiture,4,2024-09-18,Prélèvement,30
+C0097,Belgique,Flandre,Entreprise,Maçonnerie,15,2025-01-04,Virement,60
+C0098,France,Grand Est,Artisan,Toiture,3,2015-09-14,Prélèvement,60
+C0099,France,Hauts-de-France,Entreprise,Toiture,15,2023-08-08,Chèque,45
+C0100,France,Hauts-de-France,Entreprise,Aménagement extérieur,31,2012-02-09,Prélèvement,45
+C0101,Belgique,Wallonie,Entreprise,Maçonnerie,15,2010-06-06,Virement,30
+C0102,France,Île-de-France,Artisan,Électricité,2,2013-09-28,Carte,45
+C0103,Belgique,Flandre,Collectivité,Collectivité publique,58,2025-07-30,Virement,30
+C0104,France,Île-de-France,Artisan,Menuiserie,8,2014-03-22,Virement,30
+C0105,France,Grand Est,Artisan,Maçonnerie,7,2026-06-03,Virement,30
+C0106,Belgique,Wallonie,Entreprise,Plomberie et chauffage,66,2018-06-28,Virement,45
+C0107,Belgique,Wallonie,Artisan,Maçonnerie,7,2016-11-22,Carte,30
+C0108,France,Grand Est,Artisan,Électricité,1,2025-02-17,Virement,45
+C0109,France,Hauts-de-France,Artisan,Maçonnerie,4,2024-02-17,Virement,60
+C0110,Belgique,Wallonie,Entreprise,Menuiserie,41,2010-02-16,Virement,60
+C0111,Belgique,Wallonie,Entreprise,Menuiserie,20,2015-08-05,Carte,30
+C0112,France,Île-de-France,Entreprise,Menuiserie,41,2021-11-01,Prélèvement,30
+C0113,France,Grand Est,Artisan,Menuiserie,6,2024-11-30,Virement,45
+C0114,Belgique,Flandre,Entreprise,Plomberie et chauffage,13,2024-05-03,Prélèvement,45
+C0115,France,Hauts-de-France,Artisan,Toiture,2,2024-10-16,Carte,60
+C0116,France,Hauts-de-France,Entreprise,Menuiserie,47,2018-07-19,Virement,30
+C0117,France,Hauts-de-France,Entreprise,Inconnu,37,2012-03-25,Virement,30
+C0118,France,Hauts-de-France,Artisan,Plomberie et chauffage,6,2014-08-04,Prélèvement,60
+C0119,Belgique,Bruxelles-Capitale,Artisan,Toiture,3,2010-01-15,Prélèvement,30
+C0120,France,Grand Est,Artisan,Plomberie et chauffage,1,2009-11-14,Virement,30
+C0121,Belgique,Wallonie,Artisan,Électricité,4,2019-03-29,Virement,60
+C0122,France,Grand Est,Artisan,Peinture et finitions,2,2010-10-02,Virement,30
+C0123,France,Hauts-de-France,Artisan,Maçonnerie,6,2024-03-29,Virement,60
+C0124,Belgique,Wallonie,Artisan,Plomberie et chauffage,4,2025-03-24,Virement,30
+C0125,France,Hauts-de-France,Artisan,Menuiserie,9,2014-04-05,Carte,60
+C0126,Belgique,Flandre,Entreprise,Plomberie et chauffage,21,2013-09-26,Virement,60
+C0127,Belgique,Flandre,Entreprise,Plomberie et chauffage,38,2021-07-25,Virement,45
+C0128,France,Hauts-de-France,Entreprise,Plomberie et chauffage,20,2021-03-19,Chèque,60
+C0129,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,14,2014-10-23,Virement,60
+C0130,Belgique,Wallonie,Artisan,Peinture et finitions,3,2010-02-07,Virement,30
+C0131,France,Île-de-France,Entreprise,Menuiserie,30,2024-06-15,Virement,30
+C0132,France,Île-de-France,Entreprise,Toiture,34,2010-08-07,Virement,30
+C0133,Belgique,Bruxelles-Capitale,Artisan,Toiture,2,2009-07-21,Virement,30
+C0134,Belgique,Wallonie,Entreprise,Peinture et finitions,20,2018-05-25,Virement,45
+C0135,Belgique,Wallonie,Entreprise,Maçonnerie,26,2021-06-29,Virement,30
+C0136,France,Normandie,Artisan,Plomberie et chauffage,2,2016-10-01,Prélèvement,45
+C0137,Belgique,Bruxelles-Capitale,Artisan,Toiture,7,2025-12-13,Carte,30
+C0138,France,Île-de-France,Entreprise,Toiture,15,2023-11-04,Virement,30
+C0139,France,Île-de-France,Artisan,Maçonnerie,5,2022-09-30,Prélèvement,30
+C0140,France,Île-de-France,Entreprise,Toiture,89,2026-04-19,Virement,30
+C0141,France,Hauts-de-France,Artisan,Peinture et finitions,2,2019-07-30,Prélèvement,30
+C0142,Belgique,Wallonie,Artisan,Maçonnerie,1,2024-06-30,Virement,30
+C0143,France,Hauts-de-France,Entreprise,Électricité,21,2022-11-20,Chèque,45
+C0144,France,Normandie,Entreprise,Peinture et finitions,40,2023-07-11,Prélèvement,30
+C0145,Belgique,Wallonie,Artisan,Menuiserie,9,2018-03-09,Prélèvement,45
+C0146,France,Hauts-de-France,Entreprise,Aménagement extérieur,19,2011-11-05,Chèque,30
+C0147,Belgique,Flandre,Artisan,Aménagement extérieur,6,2010-10-24,Virement,60
+C0148,Belgique,Flandre,Entreprise,Électricité,101,2026-01-24,Virement,30
+C0149,France,Hauts-de-France,Entreprise,Menuiserie,29,2011-08-08,Chèque,60
+C0150,France,Hauts-de-France,Artisan,Peinture et finitions,8,2015-08-14,Chèque,45
+C0151,France,Grand Est,Entreprise,Électricité,24,2011-06-20,Virement,45
+C0152,France,Île-de-France,Artisan,Toiture,4,2024-12-05,Prélèvement,30
+C0153,France,Grand Est,Artisan,Maçonnerie,9,2016-09-30,Virement,30
+C0154,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2024-09-20,Virement,30
+C0155,France,Hauts-de-France,Artisan,Électricité,4,2016-01-03,Virement,60
+C0156,France,Grand Est,Entreprise,Menuiserie,22,2013-06-27,Carte,30
+C0157,Belgique,Flandre,Artisan,Électricité,2,2013-03-09,Virement,30
+C0158,France,Hauts-de-France,Entreprise,Menuiserie,16,2017-03-24,Virement,30
+C0159,Belgique,Wallonie,Artisan,Aménagement extérieur,2,2010-09-06,Virement,60
+C0160,France,Île-de-France,Artisan,Plomberie et chauffage,8,2013-02-11,Chèque,60
+C0161,France,Île-de-France,Artisan,Électricité,2,2023-08-25,Virement,30
+C0162,France,Hauts-de-France,Artisan,Toiture,6,2009-10-09,Chèque,30
+C0163,Belgique,Flandre,Entreprise,Inconnu,77,2011-03-26,Virement,60
+C0164,France,Hauts-de-France,Artisan,Maçonnerie,3,2012-05-21,Virement,30
+C0165,Belgique,Wallonie,Collectivité,Collectivité publique,87,2016-02-23,Virement,30
+C0166,Belgique,Wallonie,Entreprise,Menuiserie,29,2020-08-08,Virement,45
+C0167,France,Hauts-de-France,Artisan,Plomberie et chauffage,2,2026-04-17,Chèque,45
+C0168,France,Grand Est,Entreprise,Maçonnerie,15,2019-10-04,Virement,30
+C0169,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,1,2020-10-15,Virement,45
+C0170,France,Hauts-de-France,Artisan,Toiture,9,2008-12-19,Virement,45
+C0171,France,Hauts-de-France,Artisan,Aménagement extérieur,8,2020-09-08,Virement,45
+C0172,France,Hauts-de-France,Entreprise,Menuiserie,29,2018-06-11,Virement,60
+C0173,France,Hauts-de-France,Entreprise,Menuiserie,50,2019-09-18,Chèque,30
+C0174,Belgique,Wallonie,Artisan,Menuiserie,9,2019-05-26,Virement,45
+C0175,Belgique,Flandre,Artisan,Toiture,8,2020-05-10,Prélèvement,30
+C0176,Belgique,Flandre,Entreprise,Menuiserie,20,2024-02-07,Virement,30
+C0177,France,Grand Est,Entreprise,Peinture et finitions,45,2013-07-01,Chèque,30
+C0178,Belgique,Wallonie,Entreprise,Plomberie et chauffage,21,2023-11-12,Virement,30
+C0179,Belgique,Wallonie,Artisan,Aménagement extérieur,9,2013-03-13,Virement,30
+C0180,France,Île-de-France,Artisan,Maçonnerie,1,2025-05-03,Virement,45
+C0181,France,Île-de-France,Collectivité,Collectivité publique,36,2011-08-16,Virement,30
+C0182,France,Hauts-de-France,Collectivité,Collectivité publique,65,2012-02-02,Virement,30
+C0183,France,Île-de-France,Artisan,Peinture et finitions,9,2024-08-11,Virement,60
+C0184,France,Hauts-de-France,Entreprise,Menuiserie,30,2026-06-27,Virement,60
+C0185,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2019-06-04,Prélèvement,45
+C0186,France,Île-de-France,Artisan,Toiture,1,2025-05-04,Virement,30
+C0187,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,21,2023-08-14,Prélèvement,60
+C0188,France,Normandie,Collectivité,Collectivité publique,32,2009-05-17,Virement,30
+C0189,France,Grand Est,Collectivité,Collectivité publique,207,2017-12-29,Virement,30
+C0190,Belgique,Flandre,Artisan,Maçonnerie,9,2011-09-12,Prélèvement,30
+C0191,Belgique,Flandre,Artisan,Peinture et finitions,2,2014-09-21,Virement,30
+C0192,France,Île-de-France,Artisan,Électricité,3,2024-12-17,Carte,30
+C0193,France,Grand Est,Collectivité,Collectivité publique,81,2010-12-12,Virement,30
+C0194,France,Grand Est,Entreprise,Toiture,67,2013-04-06,Prélèvement,30
+C0195,France,Normandie,Entreprise,Menuiserie,41,2015-10-25,Virement,30
+C0196,France,Hauts-de-France,Collectivité,Collectivité publique,65,2011-07-21,Virement,30
+C0197,Belgique,Wallonie,Entreprise,Toiture,11,2012-04-10,Virement,45
+C0198,France,Hauts-de-France,Artisan,Toiture,8,2025-04-14,Virement,60
+C0199,France,Hauts-de-France,Artisan,Menuiserie,5,2022-04-07,Virement,45
+C0200,Belgique,Wallonie,Artisan,Peinture et finitions,7,2024-04-04,Virement,45
+C0201,Belgique,Wallonie,Entreprise,Aménagement extérieur,25,2024-12-04,Virement,45
+C0202,France,Hauts-de-France,Entreprise,Menuiserie,13,2025-07-16,Virement,30
+C0203,France,Hauts-de-France,Artisan,Maçonnerie,6,2025-04-19,Chèque,45
+C0204,Belgique,Flandre,Entreprise,Maçonnerie,37,2020-08-18,Virement,30
+C0205,France,Normandie,Artisan,Toiture,2,2023-04-10,Prélèvement,45
+C0206,Belgique,Wallonie,Artisan,Maçonnerie,2,2010-12-04,Virement,30
+C0207,Belgique,Wallonie,Artisan,Électricité,2,2021-02-04,Virement,45
+C0208,France,Hauts-de-France,Artisan,Maçonnerie,4,2009-10-04,Virement,30
+C0209,Belgique,Flandre,Collectivité,Collectivité publique,206,2009-06-29,Virement,30
+C0210,France,Hauts-de-France,Entreprise,Maçonnerie,13,2025-11-20,Virement,30
+C0211,France,Grand Est,Collectivité,Collectivité publique,103,2022-10-25,Virement,30
+C0212,France,Grand Est,Artisan,Plomberie et chauffage,1,2020-02-21,Chèque,30
+C0213,France,Hauts-de-France,Artisan,Menuiserie,7,2021-06-04,Prélèvement,60
+C0214,France,Île-de-France,Collectivité,Collectivité publique,132,2025-05-19,Virement,30
+C0215,Belgique,Wallonie,Artisan,Plomberie et chauffage,8,2021-05-28,Virement,30
+C0216,France,Hauts-de-France,Artisan,Maçonnerie,5,2026-06-15,Virement,30
+C0217,Belgique,Flandre,Artisan,Électricité,8,2014-11-28,Virement,45
+C0218,France,Grand Est,Entreprise,Toiture,13,2022-03-27,Chèque,30
+C0219,Belgique,Wallonie,Entreprise,Peinture et finitions,45,2026-03-10,Virement,30
+C0220,France,Hauts-de-France,Entreprise,Menuiserie,17,2017-01-19,Prélèvement,30
+C0221,Belgique,Wallonie,Collectivité,Collectivité publique,77,2023-07-30,Virement,30
+C0222,France,Hauts-de-France,Entreprise,Toiture,21,2018-01-31,Virement,30
+C0223,France,Île-de-France,Entreprise,Peinture et finitions,41,2023-05-01,Virement,30
+C0224,France,Île-de-France,Artisan,Menuiserie,7,2024-12-21,Virement,30
+C0225,Belgique,Wallonie,Collectivité,Collectivité publique,81,2019-10-17,Virement,30
+C0226,France,Hauts-de-France,Entreprise,Peinture et finitions,33,2017-11-02,Chèque,30
+C0227,Belgique,Wallonie,Artisan,Électricité,2,2023-09-17,Virement,45
+C0228,France,Grand Est,Artisan,Aménagement extérieur,2,2016-09-14,Virement,60
+C0229,France,Hauts-de-France,Entreprise,Maçonnerie,41,2020-04-19,Virement,45
+C0230,France,Normandie,Collectivité,Collectivité publique,60,2024-01-17,Virement,30
+C0231,Belgique,Wallonie,Artisan,Maçonnerie,8,2018-09-04,Prélèvement,30
+C0232,France,Île-de-France,Entreprise,Électricité,36,2018-04-15,Virement,60
+C0233,France,Grand Est,Entreprise,Toiture,21,2025-07-04,Chèque,45
+C0234,Belgique,Wallonie,Artisan,Toiture,8,2025-06-07,Virement,30
+C0235,Belgique,Wallonie,Artisan,Maçonnerie,2,2014-12-07,Virement,45
+C0236,Belgique,Flandre,Entreprise,Toiture,43,2012-06-18,Virement,30
+C0237,France,Hauts-de-France,Artisan,Peinture et finitions,9,2016-08-30,Chèque,30
+C0238,France,Île-de-France,Artisan,Aménagement extérieur,3,2023-01-06,Prélèvement,45
+C0239,France,Hauts-de-France,Entreprise,Maçonnerie,25,2024-08-05,Chèque,30
+C0240,France,Hauts-de-France,Collectivité,Collectivité publique,148,2013-11-22,Virement,30
+C0241,France,Grand Est,Collectivité,Collectivité publique,53,2008-11-30,Virement,30
+C0242,France,Hauts-de-France,Artisan,Aménagement extérieur,4,2016-11-28,Prélèvement,30
+C0243,France,Île-de-France,Collectivité,Collectivité publique,84,2017-01-03,Virement,30
+C0244,France,Normandie,Collectivité,Collectivité publique,204,2025-04-03,Virement,30
+C0245,France,Normandie,Entreprise,Plomberie et chauffage,47,2019-06-01,Virement,45
+C0246,Belgique,Flandre,Artisan,Plomberie et chauffage,5,2012-07-09,Virement,45
+C0247,Belgique,Wallonie,Artisan,Toiture,7,2026-03-22,Virement,60
+C0248,France,Île-de-France,Artisan,Plomberie et chauffage,5,2023-05-23,Prélèvement,30
+C0249,France,Grand Est,Entreprise,Toiture,24,2021-04-18,Prélèvement,30
+C0250,Belgique,Bruxelles-Capitale,Collectivité,Collectivité publique,125,2025-09-27,Virement,30
+C0251,Belgique,Wallonie,Artisan,Électricité,5,2025-02-24,Virement,45
+C0252,France,Normandie,Artisan,Peinture et finitions,2,2018-06-22,Prélèvement,60
+C0253,France,Hauts-de-France,Entreprise,Aménagement extérieur,14,2020-12-27,Virement,30
+C0254,Belgique,Wallonie,Entreprise,Menuiserie,26,2024-12-24,Virement,45
+C0255,Belgique,Wallonie,Entreprise,Menuiserie,13,2023-01-13,Virement,30
+C0256,France,Île-de-France,Artisan,Électricité,5,2022-04-25,Virement,30
+C0257,Belgique,Wallonie,Artisan,Maçonnerie,5,2008-08-12,Prélèvement,30
+C0258,Belgique,Flandre,Artisan,Plomberie et chauffage,7,2015-09-01,Virement,45
+C0259,Belgique,Wallonie,Collectivité,Collectivité publique,65,2008-09-08,Virement,30
+C0260,Belgique,Wallonie,Artisan,Menuiserie,3,2012-01-18,Prélèvement,30
+C0261,Belgique,Wallonie,Artisan,Inconnu,9,2012-07-26,Virement,30
+C0262,France,Île-de-France,Entreprise,Électricité,28,2019-11-20,Prélèvement,45
+C0263,Belgique,Bruxelles-Capitale,Artisan,Aménagement extérieur,2,2009-02-05,Virement,30
+C0264,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,8,2025-08-05,Prélèvement,30
+C0265,Belgique,Wallonie,Collectivité,Collectivité publique,43,2024-08-26,Virement,30
+C0266,France,Normandie,Collectivité,Collectivité publique,120,2023-06-17,Virement,30
+C0267,Belgique,Wallonie,Entreprise,Toiture,30,2026-05-25,Virement,30
+C0268,France,Grand Est,Artisan,Peinture et finitions,5,2024-10-26,Prélèvement,30
+C0269,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,34,2025-09-28,Virement,60
+C0270,France,Normandie,Entreprise,Plomberie et chauffage,30,2019-08-04,Chèque,30
+C0271,France,Île-de-France,Artisan,Électricité,4,2014-01-18,Chèque,30
+C0272,France,Grand Est,Entreprise,Toiture,17,2025-11-09,Virement,30
+C0273,France,Grand Est,Artisan,Plomberie et chauffage,5,2013-10-08,Virement,30
+C0274,France,Hauts-de-France,Entreprise,Plomberie et chauffage,28,2023-11-01,Virement,30
+C0275,Belgique,Flandre,Entreprise,Aménagement extérieur,27,2010-09-03,Virement,60
+C0276,Belgique,Bruxelles-Capitale,Artisan,Électricité,7,2017-05-13,Virement,30
+C0277,France,Hauts-de-France,Collectivité,Collectivité publique,32,2025-12-11,Virement,30
+C0278,Belgique,Wallonie,Collectivité,Collectivité publique,68,2009-11-18,Virement,30
+C0279,Belgique,Wallonie,Entreprise,Toiture,147,2018-02-18,Virement,30
+C0280,France,Grand Est,Artisan,Maçonnerie,6,2021-03-18,Carte,60
+C0281,Belgique,Wallonie,Artisan,Aménagement extérieur,7,2026-06-19,Virement,30
+C0282,France,Normandie,Artisan,Plomberie et chauffage,8,2019-06-04,Virement,60
+C0283,Belgique,Wallonie,Artisan,Maçonnerie,8,2025-10-10,Virement,45
+C0284,Belgique,Wallonie,Artisan,Maçonnerie,8,2011-06-21,Prélèvement,30
+C0285,France,Grand Est,Artisan,Toiture,1,2017-05-20,Virement,30
+C0286,France,Hauts-de-France,Entreprise,Aménagement extérieur,63,2023-12-17,Virement,45
+C0287,France,Hauts-de-France,Collectivité,Collectivité publique,38,2008-04-26,Virement,30
+C0288,France,Grand Est,Collectivité,Collectivité publique,252,2020-05-20,Virement,30
+C0289,France,Grand Est,Artisan,Aménagement extérieur,6,2019-09-04,Virement,60
+C0290,France,Normandie,Artisan,Aménagement extérieur,8,2016-07-10,Virement,30
+C0291,France,Grand Est,Artisan,Électricité,4,2023-03-08,Virement,30
+C0292,Belgique,Wallonie,Collectivité,Collectivité publique,101,2014-01-02,Virement,30
+C0293,France,Hauts-de-France,Artisan,Plomberie et chauffage,4,2025-06-20,Virement,30
+C0294,France,Normandie,Artisan,Maçonnerie,2,2013-07-30,Chèque,30
+C0295,France,Grand Est,Entreprise,Menuiserie,16,2016-04-02,Prélèvement,30
+C0296,Belgique,Flandre,Artisan,Plomberie et chauffage,1,2018-03-03,Virement,60
+C0297,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,3,2021-05-10,Virement,45
+C0298,Belgique,Wallonie,Artisan,Maçonnerie,5,2012-02-07,Virement,30
+C0299,France,Grand Est,Artisan,Inconnu,8,2025-08-07,Virement,30
+C0300,France,Hauts-de-France,Entreprise,Maçonnerie,31,2023-08-28,Virement,45
+C0301,France,Hauts-de-France,Artisan,Inconnu,5,2014-01-11,Virement,30
+C0302,France,Grand Est,Artisan,Peinture et finitions,7,2011-08-20,Virement,45
+C0303,France,Île-de-France,Artisan,Menuiserie,7,2024-05-03,Virement,60
+C0304,Belgique,Flandre,Artisan,Plomberie et chauffage,3,2008-10-02,Prélèvement,30
+C0305,France,Île-de-France,Entreprise,Maçonnerie,62,2011-02-02,Virement,45
+C0306,France,Hauts-de-France,Artisan,Plomberie et chauffage,9,2025-11-01,Virement,30
+C0307,France,Grand Est,Entreprise,Menuiserie,49,2020-08-30,Virement,45
+C0308,France,Île-de-France,Entreprise,Menuiserie,25,2022-10-11,Prélèvement,60
+C0309,France,Île-de-France,Artisan,Peinture et finitions,5,2024-09-17,Virement,60
+C0310,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2021-12-31,Prélèvement,60
+C0311,Belgique,Bruxelles-Capitale,Artisan,Électricité,4,2015-01-28,Virement,30
+C0312,Belgique,Flandre,Entreprise,Toiture,52,2017-11-08,Virement,60
+C0313,Belgique,Wallonie,Artisan,Maçonnerie,2,2010-06-13,Virement,30
+C0314,France,Grand Est,Artisan,Électricité,1,2019-06-03,Prélèvement,30
+C0315,France,Hauts-de-France,Entreprise,Maçonnerie,32,2025-05-05,Virement,30
+C0316,France,Île-de-France,Entreprise,Aménagement extérieur,33,2015-09-23,Virement,30
+C0317,Belgique,Flandre,Artisan,Plomberie et chauffage,4,2015-10-27,Virement,30
+C0318,France,Hauts-de-France,Entreprise,Inconnu,59,2019-09-09,Virement,30
+C0319,Belgique,Flandre,Artisan,Toiture,8,2023-03-13,Prélèvement,30
+C0320,France,Île-de-France,Collectivité,Collectivité publique,206,2023-08-21,Virement,30
+C0321,Belgique,Wallonie,Artisan,Maçonnerie,6,2023-06-25,Carte,60
+C0322,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,4,2019-02-11,Virement,60
+C0323,Belgique,Wallonie,Artisan,Électricité,7,2019-02-05,Virement,45
+C0324,France,Normandie,Entreprise,Peinture et finitions,18,2025-12-22,Chèque,30
+C0325,France,Hauts-de-France,Entreprise,Maçonnerie,27,2026-05-27,Chèque,45
+C0326,France,Normandie,Entreprise,Maçonnerie,23,2019-01-27,Virement,30
+C0327,France,Normandie,Artisan,Toiture,7,2018-10-12,Chèque,45
+C0328,France,Normandie,Entreprise,Menuiserie,37,2024-12-02,Virement,60
+C0329,Belgique,Wallonie,Entreprise,Électricité,27,2012-08-23,Virement,45
+C0330,Belgique,Wallonie,Artisan,Aménagement extérieur,8,2014-03-21,Virement,30
+C0331,Belgique,Wallonie,Artisan,Peinture et finitions,7,2017-11-01,Virement,30
+C0332,France,Grand Est,Entreprise,Menuiserie,25,2009-01-02,Chèque,45
+C0333,France,Hauts-de-France,Artisan,Maçonnerie,6,2011-12-24,Virement,30
+C0334,Belgique,Flandre,Artisan,Maçonnerie,1,2010-07-16,Virement,30
+C0335,Belgique,Wallonie,Collectivité,Collectivité publique,118,2017-11-30,Virement,30
+C0336,Belgique,Flandre,Artisan,Toiture,6,2012-11-22,Virement,30
+C0337,Belgique,Wallonie,Entreprise,Peinture et finitions,15,2011-05-13,Virement,30
+C0338,Belgique,Flandre,Entreprise,Aménagement extérieur,32,2015-06-23,Virement,30
+C0339,France,Hauts-de-France,Artisan,Menuiserie,9,2014-11-13,Chèque,30
+C0340,France,Hauts-de-France,Collectivité,Collectivité publique,148,2026-02-21,Virement,30
+C0341,France,Normandie,Entreprise,Maçonnerie,33,2023-07-13,Virement,45
+C0342,France,Normandie,Entreprise,Maçonnerie,23,2025-10-16,Chèque,60
+C0343,France,Hauts-de-France,Artisan,Menuiserie,4,2026-03-18,Chèque,30
+C0344,France,Hauts-de-France,Collectivité,Collectivité publique,221,2023-12-15,Virement,30
+C0345,France,Île-de-France,Artisan,Toiture,4,2008-10-18,Chèque,45
+C0346,France,Normandie,Artisan,Aménagement extérieur,5,2020-04-07,Virement,60
+C0347,France,Hauts-de-France,Artisan,Toiture,7,2012-07-15,Virement,30
+C0348,France,Hauts-de-France,Entreprise,Menuiserie,13,2019-03-16,Virement,30
+C0349,France,Hauts-de-France,Entreprise,Menuiserie,13,2021-06-07,Virement,30
+C0350,France,Hauts-de-France,Artisan,Aménagement extérieur,4,2009-02-27,Virement,60
+C0351,France,Normandie,Artisan,Peinture et finitions,5,2024-10-01,Virement,45
+C0352,France,Hauts-de-France,Collectivité,Collectivité publique,81,2024-02-03,Virement,30
+C0353,France,Normandie,Artisan,Maçonnerie,4,2026-03-08,Virement,30
+C0354,Belgique,Wallonie,Artisan,Électricité,6,2021-10-25,Carte,30
+C0355,France,Île-de-France,Collectivité,Collectivité publique,62,2018-12-11,Virement,30
+C0356,France,Grand Est,Entreprise,Aménagement extérieur,12,2009-04-23,Prélèvement,60
+C0357,Belgique,Flandre,Collectivité,Collectivité publique,38,2024-01-14,Virement,30
+C0358,Belgique,Flandre,Entreprise,Menuiserie,30,2014-08-21,Virement,60
+C0359,France,Hauts-de-France,Artisan,Toiture,6,2019-05-21,Virement,30
+C0360,France,Hauts-de-France,Artisan,Peinture et finitions,9,2025-06-27,Virement,45
+C0361,Belgique,Wallonie,Collectivité,Collectivité publique,47,2014-02-21,Virement,30
+C0362,France,Île-de-France,Artisan,Maçonnerie,3,2012-10-12,Virement,30
+C0363,France,Hauts-de-France,Artisan,Plomberie et chauffage,6,2014-08-23,Virement,30
+C0364,France,Hauts-de-France,Entreprise,Inconnu,60,2018-10-31,Prélèvement,30
+C0365,Belgique,Flandre,Artisan,Maçonnerie,8,2021-08-04,Virement,30
+C0366,France,Grand Est,Entreprise,Plomberie et chauffage,30,2023-12-18,Prélèvement,45
+C0367,France,Île-de-France,Entreprise,Toiture,15,2025-01-24,Virement,60
+C0368,France,Île-de-France,Artisan,Menuiserie,6,2023-06-10,Virement,45
+C0369,France,Hauts-de-France,Artisan,Maçonnerie,1,2010-09-12,Virement,45
+C0370,Belgique,Flandre,Artisan,Toiture,4,2016-10-31,Virement,30
+C0371,Belgique,Wallonie,Artisan,Peinture et finitions,5,2016-02-06,Virement,60
+C0372,Belgique,Wallonie,Entreprise,Maçonnerie,18,2015-02-20,Virement,45
+C0373,France,Île-de-France,Artisan,Aménagement extérieur,2,2025-09-21,Chèque,30
+C0374,France,Grand Est,Entreprise,Menuiserie,22,2009-05-11,Virement,45
+C0375,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2018-06-15,Virement,45
+C0376,Belgique,Wallonie,Artisan,Maçonnerie,2,2014-05-23,Virement,30
+C0377,France,Hauts-de-France,Entreprise,Électricité,39,2024-12-05,Virement,60
+C0378,France,Grand Est,Artisan,Inconnu,4,2015-08-15,Virement,60
+C0379,France,Grand Est,Collectivité,Collectivité publique,256,2024-11-06,Virement,30
+C0380,Belgique,Flandre,Artisan,Électricité,7,2023-06-14,Virement,60
+C0381,Belgique,Wallonie,Entreprise,Peinture et finitions,19,2020-07-24,Virement,30
+C0382,France,Grand Est,Entreprise,Aménagement extérieur,41,2024-02-15,Virement,30
+C0383,France,Hauts-de-France,Entreprise,Toiture,33,2017-04-18,Virement,30
+C0384,France,Hauts-de-France,Entreprise,Peinture et finitions,63,2024-02-10,Virement,60
+C0385,France,Hauts-de-France,Collectivité,Collectivité publique,42,2025-06-20,Virement,30
+C0386,France,Île-de-France,Collectivité,Collectivité publique,78,2023-06-12,Virement,30
+C0387,Belgique,Wallonie,Artisan,Aménagement extérieur,7,2017-01-18,Virement,30
+C0388,France,Grand Est,Artisan,Menuiserie,4,2014-04-10,Virement,30
+C0389,Belgique,Wallonie,Entreprise,Aménagement extérieur,14,2025-02-07,Prélèvement,45
+C0390,Belgique,Wallonie,Artisan,Inconnu,3,2025-02-01,Virement,60
+C0391,Belgique,Flandre,Entreprise,Menuiserie,15,2025-07-07,Virement,45
+C0392,France,Hauts-de-France,Entreprise,Peinture et finitions,60,2024-03-31,Virement,45
+C0393,Belgique,Wallonie,Artisan,Menuiserie,2,2019-08-17,Virement,45
+C0394,Belgique,Flandre,Artisan,Menuiserie,5,2010-12-19,Virement,30
+C0395,France,Île-de-France,Artisan,Toiture,4,2024-08-07,Virement,30
+C0396,Belgique,Bruxelles-Capitale,Entreprise,Menuiserie,23,2010-03-26,Virement,60
+C0397,France,Île-de-France,Artisan,Aménagement extérieur,9,2017-05-10,Virement,45
+C0398,France,Hauts-de-France,Artisan,Maçonnerie,6,2020-08-13,Virement,30
+C0399,France,Grand Est,Entreprise,Menuiserie,16,2013-06-17,Virement,45
+C0400,Belgique,Wallonie,Entreprise,Peinture et finitions,47,2009-03-24,Virement,60
+C0401,Belgique,Wallonie,Entreprise,Toiture,34,2010-10-22,Virement,45
+C0402,France,Hauts-de-France,Collectivité,Collectivité publique,35,2023-12-01,Virement,30
+C0403,France,Île-de-France,Artisan,Maçonnerie,8,2026-02-01,Virement,60
+C0404,Belgique,Wallonie,Entreprise,Toiture,25,2025-08-04,Virement,60
+C0405,France,Île-de-France,Artisan,Plomberie et chauffage,1,2018-06-04,Chèque,45
+C0406,Belgique,Flandre,Artisan,Toiture,3,2024-05-06,Prélèvement,30
+C0407,Belgique,Flandre,Artisan,Maçonnerie,8,2012-02-20,Prélèvement,30
+C0408,France,Hauts-de-France,Artisan,Électricité,7,2024-03-11,Prélèvement,60
+C0409,Belgique,Wallonie,Entreprise,Électricité,18,2018-01-15,Carte,45
+C0410,Belgique,Bruxelles-Capitale,Entreprise,Toiture,24,2018-03-07,Carte,30
+C0411,France,Grand Est,Entreprise,Toiture,24,2025-05-11,Chèque,60
+C0412,Belgique,Wallonie,Entreprise,Menuiserie,19,2026-03-14,Virement,45
+C0413,France,Grand Est,Entreprise,Maçonnerie,15,2026-01-09,Chèque,30
+C0414,France,Île-de-France,Entreprise,Maçonnerie,26,2014-01-06,Virement,30
+C0415,France,Grand Est,Entreprise,Menuiserie,20,2024-11-10,Virement,30
+C0416,France,Normandie,Artisan,Toiture,2,2015-10-06,Chèque,30
+C0417,Belgique,Wallonie,Artisan,Aménagement extérieur,8,2011-06-24,Prélèvement,60
+C0418,France,Hauts-de-France,Artisan,Plomberie et chauffage,8,2024-10-11,Virement,60
+C0419,France,Hauts-de-France,Collectivité,Collectivité publique,476,2024-09-16,Virement,30
+C0420,Belgique,Wallonie,Entreprise,Maçonnerie,20,2020-06-21,Prélèvement,30
+C0421,France,Grand Est,Artisan,Aménagement extérieur,8,2014-05-28,Carte,45
+C0422,France,Grand Est,Entreprise,Maçonnerie,17,2024-04-19,Virement,45
+C0423,France,Normandie,Entreprise,Maçonnerie,24,2009-10-31,Virement,30
+C0424,Belgique,Wallonie,Entreprise,Inconnu,18,2021-07-25,Virement,45
+C0425,France,Grand Est,Entreprise,Toiture,16,2012-07-08,Prélèvement,30
+C0426,France,Hauts-de-France,Artisan,Maçonnerie,3,2015-06-06,Virement,45
+C0427,Belgique,Wallonie,Artisan,Toiture,4,2008-06-18,Virement,45
+C0428,France,Normandie,Artisan,Peinture et finitions,8,2014-05-29,Virement,60
+C0429,Belgique,Wallonie,Artisan,Aménagement extérieur,4,2023-03-08,Prélèvement,45
+C0430,France,Hauts-de-France,Artisan,Plomberie et chauffage,1,2015-07-12,Virement,30
+C0431,Belgique,Bruxelles-Capitale,Entreprise,Aménagement extérieur,38,2010-04-12,Virement,30
+C0432,France,Hauts-de-France,Artisan,Aménagement extérieur,5,2025-10-22,Virement,30
+C0433,France,Normandie,Artisan,Toiture,2,2026-03-16,Virement,30
+C0434,Belgique,Flandre,Artisan,Électricité,1,2021-02-18,Virement,30
+C0435,France,Île-de-France,Artisan,Électricité,4,2013-02-10,Prélèvement,60
+C0436,France,Île-de-France,Artisan,Électricité,6,2025-07-08,Virement,45
+C0437,France,Hauts-de-France,Entreprise,Aménagement extérieur,24,2024-02-20,Virement,30
+C0438,France,Île-de-France,Entreprise,Menuiserie,18,2023-05-29,Virement,30
+C0439,France,Hauts-de-France,Collectivité,Collectivité publique,44,2019-10-06,Virement,30
+C0440,France,Hauts-de-France,Entreprise,Maçonnerie,27,2026-06-15,Prélèvement,60
+C0441,France,Île-de-France,Artisan,Maçonnerie,2,2010-10-18,Virement,30
+C0442,France,Normandie,Artisan,Maçonnerie,3,2015-10-12,Prélèvement,30
+C0443,France,Grand Est,Artisan,Plomberie et chauffage,1,2025-09-23,Virement,45
+C0444,France,Grand Est,Entreprise,Maçonnerie,30,2008-10-31,Virement,30
+C0445,France,Grand Est,Entreprise,Aménagement extérieur,16,2008-04-15,Virement,30
+C0446,France,Hauts-de-France,Entreprise,Plomberie et chauffage,17,2017-02-13,Virement,30
+C0447,France,Hauts-de-France,Entreprise,Aménagement extérieur,44,2014-06-10,Virement,45
+C0448,France,Grand Est,Entreprise,Peinture et finitions,44,2024-11-20,Chèque,60
+C0449,Belgique,Wallonie,Artisan,Toiture,1,2008-09-29,Carte,60
+C0450,Belgique,Wallonie,Entreprise,Maçonnerie,39,2023-12-06,Virement,30
+C0451,France,Hauts-de-France,Artisan,Menuiserie,1,2008-08-12,Prélèvement,45
+C0452,Belgique,Flandre,Entreprise,Toiture,27,2020-11-20,Carte,30
+C0453,France,Grand Est,Artisan,Électricité,4,2020-05-07,Virement,30
+C0454,France,Grand Est,Entreprise,Maçonnerie,15,2019-02-27,Virement,45
+C0455,France,Île-de-France,Collectivité,Collectivité publique,418,2024-09-03,Virement,30
+C0456,France,Grand Est,Entreprise,Maçonnerie,27,2025-02-27,Carte,60
+C0457,France,Grand Est,Artisan,Menuiserie,3,2024-12-07,Virement,45
+C0458,Belgique,Wallonie,Artisan,Maçonnerie,1,2015-08-20,Prélèvement,30
+C0459,Belgique,Wallonie,Artisan,Toiture,8,2025-08-01,Virement,30
+C0460,Belgique,Wallonie,Entreprise,Menuiserie,14,2025-02-11,Virement,60
+C0461,France,Île-de-France,Entreprise,Plomberie et chauffage,34,2024-10-31,Chèque,30
+C0462,France,Hauts-de-France,Artisan,Toiture,5,2021-01-02,Virement,30
+C0463,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,2,2021-10-18,Virement,30
+C0464,France,Hauts-de-France,Artisan,Toiture,8,2016-07-24,Prélèvement,30
+C0465,France,Île-de-France,Entreprise,Aménagement extérieur,22,2012-06-20,Virement,30
+C0466,France,Grand Est,Artisan,Maçonnerie,2,2021-02-05,Virement,30
+C0467,Belgique,Wallonie,Entreprise,Peinture et finitions,18,2013-07-01,Virement,30
+C0468,Belgique,Wallonie,Entreprise,Maçonnerie,14,2019-12-27,Virement,30
+C0469,France,Normandie,Artisan,Menuiserie,8,2024-09-17,Virement,45
+C0470,France,Île-de-France,Entreprise,Plomberie et chauffage,16,2016-08-15,Prélèvement,45
+C0471,Belgique,Wallonie,Collectivité,Collectivité publique,43,2009-12-16,Virement,30
+C0472,Belgique,Wallonie,Artisan,Plomberie et chauffage,8,2010-01-03,Virement,30
+C0473,France,Grand Est,Artisan,Inconnu,8,2023-04-01,Virement,45
+C0474,France,Grand Est,Artisan,Menuiserie,6,2012-02-10,Virement,60
+C0475,France,Hauts-de-France,Entreprise,Plomberie et chauffage,14,2021-12-29,Chèque,30
+C0476,France,Grand Est,Artisan,Plomberie et chauffage,6,2018-10-25,Chèque,30
+C0477,Belgique,Wallonie,Artisan,Inconnu,8,2011-12-24,Virement,60
+C0478,Belgique,Flandre,Artisan,Aménagement extérieur,9,2009-05-13,Virement,30
+C0479,France,Île-de-France,Artisan,Électricité,7,2008-06-01,Chèque,45
+C0480,Belgique,Flandre,Artisan,Plomberie et chauffage,3,2010-02-22,Virement,45
+C0481,France,Grand Est,Artisan,Plomberie et chauffage,5,2024-03-15,Prélèvement,60
+C0482,France,Île-de-France,Artisan,Maçonnerie,5,2023-03-24,Virement,30
+C0483,France,Grand Est,Entreprise,Électricité,16,2011-03-18,Carte,30
+C0484,France,Grand Est,Entreprise,Aménagement extérieur,26,2025-04-14,Carte,60
+C0485,France,Hauts-de-France,Artisan,Toiture,6,2026-03-26,Chèque,30
+C0486,France,Hauts-de-France,Artisan,Peinture et finitions,6,2011-10-02,Carte,60
+C0487,France,Hauts-de-France,Artisan,Maçonnerie,5,2010-12-27,Chèque,30
+C0488,France,Normandie,Artisan,Maçonnerie,9,2014-05-24,Virement,30
+C0489,France,Île-de-France,Entreprise,Aménagement extérieur,15,2026-06-18,Virement,30
+C0490,Belgique,Wallonie,Entreprise,Menuiserie,17,2018-05-22,Carte,60
+C0491,France,Hauts-de-France,Artisan,Toiture,7,2009-03-05,Virement,60
+C0492,France,Grand Est,Entreprise,Maçonnerie,30,2022-09-24,Virement,30
+C0493,Belgique,Wallonie,Artisan,Peinture et finitions,9,2026-02-06,Virement,45
+C0494,France,Normandie,Artisan,Toiture,5,2008-09-11,Virement,30
+C0495,Belgique,Flandre,Artisan,Toiture,7,2026-05-04,Virement,45
+C0496,France,Grand Est,Artisan,Toiture,2,2012-01-13,Virement,30
+C0497,Belgique,Flandre,Entreprise,Maçonnerie,94,2024-12-15,Virement,30
+C0498,France,Hauts-de-France,Artisan,Plomberie et chauffage,9,2016-01-17,Virement,45
+C0499,Belgique,Wallonie,Entreprise,Électricité,42,2026-05-15,Virement,30
+C0500,France,Hauts-de-France,Entreprise,Maçonnerie,35,2022-11-12,Virement,60
+C0501,France,Île-de-France,Artisan,Plomberie et chauffage,1,2025-05-14,Virement,30
+C0502,France,Île-de-France,Entreprise,Maçonnerie,31,2018-11-15,Chèque,60
+C0503,France,Grand Est,Collectivité,Collectivité publique,29,2026-06-28,Virement,30
+C0504,Belgique,Flandre,Entreprise,Peinture et finitions,23,2022-01-11,Virement,60
+C0505,France,Île-de-France,Entreprise,Plomberie et chauffage,18,2018-02-09,Virement,30
+C0506,France,Normandie,Artisan,Toiture,5,2020-03-30,Virement,60
+C0507,Belgique,Wallonie,Artisan,Peinture et finitions,3,2022-05-16,Carte,60
+C0508,Belgique,Wallonie,Artisan,Maçonnerie,1,2023-03-25,Virement,30
+C0509,France,Hauts-de-France,Artisan,Menuiserie,8,2020-01-12,Virement,30
+C0510,France,Grand Est,Entreprise,Maçonnerie,16,2008-08-03,Carte,30
+C0511,France,Grand Est,Artisan,Maçonnerie,1,2010-12-22,Virement,45
+C0512,France,Hauts-de-France,Artisan,Inconnu,3,2023-07-07,Chèque,30
+C0513,France,Hauts-de-France,Entreprise,Peinture et finitions,21,2023-02-21,Prélèvement,30
+C0514,France,Hauts-de-France,Entreprise,Maçonnerie,20,2009-11-01,Virement,60
+C0515,Belgique,Wallonie,Artisan,Toiture,4,2015-03-02,Virement,45
+C0516,Belgique,Wallonie,Artisan,Toiture,5,2024-07-28,Virement,60
+C0517,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,5,2016-12-22,Virement,45
+C0518,France,Hauts-de-France,Artisan,Menuiserie,5,2010-09-17,Prélèvement,60
+C0519,Belgique,Wallonie,Entreprise,Peinture et finitions,74,2021-02-15,Prélèvement,30
+C0520,France,Grand Est,Artisan,Toiture,8,2019-01-11,Virement,30
+C0521,Belgique,Flandre,Artisan,Maçonnerie,6,2020-02-08,Virement,60
+C0522,France,Hauts-de-France,Entreprise,Toiture,22,2014-08-29,Virement,30
+C0523,France,Normandie,Artisan,Menuiserie,6,2023-12-31,Carte,45
+C0524,France,Hauts-de-France,Artisan,Toiture,2,2025-07-15,Virement,30
+C0525,Belgique,Wallonie,Entreprise,Maçonnerie,35,2015-03-20,Virement,30
+C0526,Belgique,Wallonie,Entreprise,Toiture,31,2018-10-01,Virement,30
+C0527,France,Île-de-France,Entreprise,Peinture et finitions,151,2012-06-11,Virement,30
+C0528,France,Hauts-de-France,Collectivité,Collectivité publique,49,2016-06-17,Virement,30
+C0529,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,30,2009-06-25,Virement,45
+C0530,Belgique,Wallonie,Entreprise,Toiture,102,2013-03-17,Virement,30
+C0531,France,Hauts-de-France,Artisan,Menuiserie,2,2024-07-21,Virement,30
+C0532,France,Hauts-de-France,Entreprise,Menuiserie,155,2026-01-06,Virement,45
+C0533,France,Grand Est,Entreprise,Maçonnerie,18,2008-12-21,Virement,30
+C0534,Belgique,Wallonie,Artisan,Maçonnerie,9,2014-07-17,Virement,30
+C0535,France,Grand Est,Entreprise,Peinture et finitions,37,2014-11-05,Chèque,60
+C0536,France,Hauts-de-France,Entreprise,Électricité,12,2025-02-24,Virement,30
+C0537,France,Grand Est,Collectivité,Collectivité publique,69,2013-02-24,Virement,30
+C0538,France,Hauts-de-France,Entreprise,Toiture,28,2012-04-20,Virement,60
+C0539,Belgique,Flandre,Artisan,Maçonnerie,6,2018-04-04,Carte,30
+C0540,France,Hauts-de-France,Artisan,Peinture et finitions,8,2023-04-28,Virement,45
+C0541,France,Hauts-de-France,Artisan,Maçonnerie,3,2017-02-26,Virement,60
+C0542,France,Hauts-de-France,Entreprise,Peinture et finitions,24,2025-04-10,Virement,45
+C0543,France,Île-de-France,Collectivité,Collectivité publique,176,2011-11-09,Virement,30
+C0544,France,Hauts-de-France,Entreprise,Plomberie et chauffage,12,2013-09-05,Virement,30
+C0545,Belgique,Flandre,Entreprise,Menuiserie,24,2021-02-06,Virement,30
+C0546,Belgique,Bruxelles-Capitale,Artisan,Toiture,5,2026-02-11,Virement,45
+C0547,Belgique,Flandre,Entreprise,Peinture et finitions,37,2013-04-22,Virement,45
+C0548,Belgique,Flandre,Artisan,Maçonnerie,4,2008-08-18,Virement,30
+C0549,France,Normandie,Entreprise,Aménagement extérieur,31,2023-04-30,Virement,60
+C0550,France,Hauts-de-France,Entreprise,Maçonnerie,20,2015-06-17,Carte,30
+C0551,Belgique,Flandre,Entreprise,Menuiserie,48,2023-12-30,Virement,30
+C0552,France,Hauts-de-France,Artisan,Peinture et finitions,8,2014-11-19,Carte,30
+C0553,Belgique,Flandre,Entreprise,Maçonnerie,41,2013-06-15,Virement,30
+C0554,France,Normandie,Entreprise,Électricité,22,2012-03-11,Virement,30
+C0555,Belgique,Wallonie,Entreprise,Peinture et finitions,45,2011-03-14,Virement,45
+C0556,France,Île-de-France,Entreprise,Plomberie et chauffage,21,2014-11-16,Virement,60
+C0557,France,Hauts-de-France,Artisan,Maçonnerie,2,2023-04-26,Virement,60
+C0558,France,Hauts-de-France,Entreprise,Électricité,28,2024-05-25,Virement,45
+C0559,Belgique,Flandre,Entreprise,Électricité,43,2008-12-16,Prélèvement,30
+C0560,Belgique,Bruxelles-Capitale,Artisan,Électricité,8,2010-01-09,Virement,60
+C0561,France,Hauts-de-France,Collectivité,Collectivité publique,57,2025-09-11,Virement,30
+C0562,Belgique,Wallonie,Artisan,Toiture,8,2025-08-26,Virement,30
+C0563,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,4,2012-05-06,Virement,60
+C0564,France,Hauts-de-France,Entreprise,Maçonnerie,36,2015-11-26,Virement,30
+C0565,France,Normandie,Artisan,Menuiserie,9,2026-03-05,Virement,30
+C0566,Belgique,Flandre,Artisan,Inconnu,1,2022-11-21,Carte,30
+C0567,Belgique,Bruxelles-Capitale,Artisan,Toiture,4,2014-02-24,Virement,45
+C0568,France,Grand Est,Artisan,Aménagement extérieur,4,2013-03-12,Virement,30
+C0569,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2024-08-17,Virement,30
+C0570,Belgique,Wallonie,Artisan,Peinture et finitions,6,2009-02-04,Virement,45
+C0571,France,Hauts-de-France,Collectivité,Collectivité publique,125,2024-06-03,Virement,30
+C0572,France,Île-de-France,Artisan,Plomberie et chauffage,7,2018-06-11,Prélèvement,45
+C0573,France,Hauts-de-France,Entreprise,Menuiserie,44,2012-04-01,Chèque,60
+C0574,France,Île-de-France,Artisan,Toiture,4,2025-02-11,Virement,30
+C0575,France,Hauts-de-France,Entreprise,Plomberie et chauffage,25,2009-04-01,Virement,30
+C0576,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,9,2016-01-01,Virement,30
+C0577,Belgique,Wallonie,Artisan,Menuiserie,8,2023-02-08,Virement,30
+C0578,Belgique,Flandre,Artisan,Menuiserie,4,2024-01-06,Carte,45
+C0579,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2024-10-10,Virement,45
+C0580,France,Normandie,Artisan,Menuiserie,8,2012-07-14,Carte,30
+C0581,Belgique,Wallonie,Artisan,Toiture,2,2021-05-29,Virement,30
+C0582,Belgique,Flandre,Artisan,Plomberie et chauffage,5,2018-10-14,Virement,60
+C0583,France,Normandie,Artisan,Maçonnerie,2,2008-12-31,Virement,30
+C0584,Belgique,Wallonie,Entreprise,Maçonnerie,13,2012-01-24,Virement,30
+C0585,Belgique,Flandre,Entreprise,Aménagement extérieur,23,2021-08-22,Virement,30
+C0586,France,Hauts-de-France,Entreprise,Plomberie et chauffage,17,2025-09-09,Virement,30
+C0587,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,3,2011-04-24,Virement,60
+C0588,Belgique,Wallonie,Artisan,Électricité,9,2025-05-11,Virement,30
+C0589,France,Normandie,Artisan,Plomberie et chauffage,7,2015-10-19,Carte,60
+C0590,France,Île-de-France,Entreprise,Menuiserie,11,2022-03-20,Virement,30
+C0591,France,Grand Est,Collectivité,Collectivité publique,52,2026-05-21,Virement,30
+C0592,France,Hauts-de-France,Collectivité,Collectivité publique,100,2026-01-28,Virement,30
+C0593,Belgique,Flandre,Entreprise,Menuiserie,32,2016-10-28,Prélèvement,45
+C0594,Belgique,Wallonie,Entreprise,Maçonnerie,51,2019-11-16,Virement,45
+C0595,Belgique,Wallonie,Entreprise,Électricité,14,2020-10-03,Virement,45
+C0596,France,Île-de-France,Collectivité,Collectivité publique,43,2013-10-04,Virement,30
+C0597,France,Hauts-de-France,Artisan,Aménagement extérieur,2,2014-08-12,Virement,30
+C0598,Belgique,Flandre,Entreprise,Menuiserie,11,2012-05-20,Prélèvement,60
+C0599,Belgique,Wallonie,Artisan,Maçonnerie,3,2021-08-15,Virement,30
+C0600,France,Normandie,Artisan,Aménagement extérieur,5,2023-01-25,Virement,30
+C0601,France,Île-de-France,Artisan,Plomberie et chauffage,6,2017-12-29,Carte,30
+C0602,Belgique,Flandre,Entreprise,Menuiserie,14,2023-04-30,Virement,60
+C0603,France,Hauts-de-France,Entreprise,Électricité,33,2008-03-23,Virement,30
+C0604,France,Hauts-de-France,Entreprise,Plomberie et chauffage,23,2024-01-28,Virement,30
+C0605,Belgique,Wallonie,Artisan,Menuiserie,1,2024-02-05,Carte,45
+C0606,France,Grand Est,Artisan,Peinture et finitions,5,2020-02-12,Virement,30
+C0607,France,Normandie,Artisan,Plomberie et chauffage,2,2014-04-15,Virement,45
+C0608,France,Grand Est,Entreprise,Maçonnerie,22,2014-12-04,Virement,45
+C0609,Belgique,Wallonie,Artisan,Toiture,9,2023-02-10,Virement,30
+C0610,France,Normandie,Artisan,Aménagement extérieur,4,2012-06-07,Virement,30
+C0611,Belgique,Bruxelles-Capitale,Artisan,Inconnu,1,2024-09-23,Virement,45
+C0612,Belgique,Wallonie,Collectivité,Collectivité publique,75,2022-10-18,Virement,30
+C0613,France,Hauts-de-France,Artisan,Menuiserie,5,2019-05-12,Virement,30
+C0614,Belgique,Wallonie,Artisan,Électricité,5,2011-01-16,Virement,30
+C0615,France,Normandie,Artisan,Maçonnerie,2,2019-02-28,Virement,30
+C0616,France,Grand Est,Artisan,Menuiserie,3,2017-10-21,Chèque,60
+C0617,France,Normandie,Entreprise,Aménagement extérieur,17,2023-02-25,Virement,60
+C0618,Belgique,Wallonie,Entreprise,Toiture,48,2020-01-11,Prélèvement,30
+C0619,France,Grand Est,Artisan,Maçonnerie,9,2017-08-06,Virement,60
+C0620,Belgique,Wallonie,Entreprise,Menuiserie,28,2017-04-08,Virement,45
+C0621,Belgique,Flandre,Entreprise,Électricité,26,2016-03-25,Virement,45
+C0622,France,Hauts-de-France,Artisan,Maçonnerie,7,2018-07-26,Virement,30
+C0623,Belgique,Wallonie,Entreprise,Menuiserie,18,2011-12-06,Virement,45
+C0624,France,Hauts-de-France,Entreprise,Plomberie et chauffage,39,2025-06-08,Virement,60
+C0625,Belgique,Flandre,Artisan,Inconnu,7,2018-10-27,Virement,30
+C0626,France,Île-de-France,Artisan,Plomberie et chauffage,2,2021-09-03,Prélèvement,45
+C0627,Belgique,Wallonie,Artisan,Toiture,5,2022-01-11,Virement,60
+C0628,France,Île-de-France,Collectivité,Collectivité publique,132,2024-07-08,Virement,30
+C0629,France,Île-de-France,Artisan,Maçonnerie,1,2025-11-11,Virement,45
+C0630,France,Hauts-de-France,Artisan,Toiture,1,2018-10-09,Virement,60
+C0631,France,Hauts-de-France,Artisan,Toiture,1,2025-10-07,Virement,45
+C0632,France,Île-de-France,Artisan,Aménagement extérieur,3,2020-05-25,Virement,45
+C0633,France,Hauts-de-France,Artisan,Plomberie et chauffage,5,2017-03-03,Virement,30
+C0634,France,Hauts-de-France,Artisan,Maçonnerie,1,2022-05-27,Chèque,30
+C0635,France,Île-de-France,Entreprise,Aménagement extérieur,54,2023-11-22,Carte,60
+C0636,France,Hauts-de-France,Entreprise,Maçonnerie,50,2014-05-24,Virement,30
+C0637,Belgique,Wallonie,Entreprise,Électricité,30,2020-01-03,Prélèvement,30
+C0638,France,Hauts-de-France,Entreprise,Plomberie et chauffage,46,2022-02-06,Virement,60
+C0639,Belgique,Wallonie,Artisan,Toiture,8,2017-02-01,Virement,60
+C0640,France,Grand Est,Entreprise,Plomberie et chauffage,22,2015-02-12,Virement,30
+C0641,Belgique,Wallonie,Artisan,Toiture,9,2017-07-05,Virement,30
+C0642,France,Normandie,Entreprise,Peinture et finitions,97,2009-11-01,Virement,30
+C0643,France,Hauts-de-France,Artisan,Plomberie et chauffage,3,2019-12-03,Chèque,60
+C0644,France,Normandie,Entreprise,Peinture et finitions,18,2011-07-23,Prélèvement,30
+C0645,France,Île-de-France,Entreprise,Plomberie et chauffage,13,2024-07-05,Prélèvement,30
+C0646,France,Hauts-de-France,Collectivité,Collectivité publique,61,2022-06-27,Virement,30
+C0647,France,Île-de-France,Artisan,Toiture,4,2016-08-05,Virement,60
+C0648,France,Hauts-de-France,Artisan,Menuiserie,2,2025-01-31,Virement,30
+C0649,France,Hauts-de-France,Artisan,Peinture et finitions,3,2011-03-06,Virement,30
+C0650,France,Hauts-de-France,Artisan,Aménagement extérieur,5,2011-01-12,Virement,30
+C0651,France,Hauts-de-France,Artisan,Inconnu,3,2009-06-06,Virement,45
+C0652,France,Grand Est,Artisan,Toiture,5,2011-10-17,Virement,30
+C0653,France,Hauts-de-France,Artisan,Toiture,8,2026-02-09,Virement,30
+C0654,Belgique,Wallonie,Artisan,Peinture et finitions,9,2018-09-20,Virement,60
+C0655,Belgique,Bruxelles-Capitale,Artisan,Inconnu,5,2024-02-29,Carte,30
+C0656,France,Hauts-de-France,Entreprise,Maçonnerie,17,2014-06-22,Virement,45
+C0657,Belgique,Flandre,Entreprise,Électricité,12,2012-06-01,Carte,60
+C0658,France,Grand Est,Artisan,Peinture et finitions,4,2019-07-01,Virement,45
+C0659,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,42,2022-09-28,Virement,30
+C0660,France,Hauts-de-France,Entreprise,Électricité,13,2016-02-19,Virement,45
+C0661,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,9,2008-06-12,Carte,30
+C0662,France,Grand Est,Entreprise,Menuiserie,48,2015-01-26,Virement,30
+C0663,Belgique,Wallonie,Artisan,Plomberie et chauffage,4,2010-07-24,Virement,30
+C0664,France,Hauts-de-France,Entreprise,Peinture et finitions,80,2024-11-06,Prélèvement,30
+C0665,France,Hauts-de-France,Artisan,Inconnu,8,2026-06-02,Virement,45
+C0666,France,Grand Est,Entreprise,Aménagement extérieur,18,2008-10-22,Chèque,30
+C0667,France,Île-de-France,Artisan,Plomberie et chauffage,6,2021-03-30,Virement,45
+C0668,France,Normandie,Entreprise,Peinture et finitions,53,2020-02-09,Virement,30
+C0669,France,Île-de-France,Artisan,Maçonnerie,2,2009-02-22,Virement,30
+C0670,France,Hauts-de-France,Collectivité,Collectivité publique,56,2013-01-31,Virement,30
+C0671,France,Grand Est,Artisan,Toiture,5,2018-01-21,Virement,45
+C0672,France,Hauts-de-France,Entreprise,Menuiserie,17,2015-07-05,Carte,60
+C0673,France,Hauts-de-France,Entreprise,Électricité,19,2025-11-06,Carte,60
+C0674,France,Normandie,Artisan,Plomberie et chauffage,4,2010-01-31,Virement,30
+C0675,France,Grand Est,Entreprise,Menuiserie,17,2025-09-03,Virement,45
+C0676,France,Île-de-France,Artisan,Toiture,7,2019-12-12,Virement,45
+C0677,France,Grand Est,Artisan,Maçonnerie,4,2025-08-22,Virement,60
+C0678,France,Hauts-de-France,Entreprise,Inconnu,37,2015-11-10,Virement,60
+C0679,Belgique,Bruxelles-Capitale,Entreprise,Menuiserie,23,2018-04-09,Prélèvement,45
+C0680,Belgique,Wallonie,Artisan,Maçonnerie,4,2020-05-16,Carte,45
+C0681,Belgique,Flandre,Artisan,Aménagement extérieur,6,2015-08-07,Virement,60
+C0682,Belgique,Wallonie,Entreprise,Peinture et finitions,13,2014-01-16,Virement,60
+C0683,France,Grand Est,Entreprise,Aménagement extérieur,64,2013-04-30,Carte,60
+C0684,France,Hauts-de-France,Artisan,Toiture,7,2013-01-23,Prélèvement,30
+C0685,Belgique,Flandre,Artisan,Maçonnerie,8,2025-03-26,Virement,45
+C0686,France,Île-de-France,Entreprise,Électricité,20,2013-08-20,Virement,30
+C0687,France,Hauts-de-France,Artisan,Toiture,5,2019-11-06,Prélèvement,45
+C0688,France,Île-de-France,Artisan,Maçonnerie,6,2015-09-07,Virement,30
+C0689,France,Hauts-de-France,Collectivité,Collectivité publique,37,2024-02-04,Virement,30
+C0690,Belgique,Wallonie,Artisan,Toiture,3,2026-04-10,Carte,30
+C0691,Belgique,Wallonie,Entreprise,Plomberie et chauffage,153,2016-11-29,Virement,30
+C0692,France,Île-de-France,Entreprise,Maçonnerie,23,2024-02-21,Virement,45
+C0693,Belgique,Wallonie,Entreprise,Maçonnerie,16,2017-04-24,Carte,30
+C0694,France,Hauts-de-France,Collectivité,Collectivité publique,113,2025-11-22,Virement,30
+C0695,France,Hauts-de-France,Entreprise,Toiture,25,2024-04-07,Virement,30
+C0696,Belgique,Flandre,Entreprise,Plomberie et chauffage,13,2015-11-25,Virement,60
+C0697,France,Normandie,Entreprise,Peinture et finitions,25,2016-06-08,Carte,45
+C0698,Belgique,Wallonie,Artisan,Maçonnerie,5,2023-10-25,Virement,30
+C0699,France,Grand Est,Artisan,Électricité,6,2017-07-18,Chèque,30
+C0700,France,Hauts-de-France,Artisan,Plomberie et chauffage,6,2022-01-08,Virement,30
+C0701,Belgique,Wallonie,Collectivité,Collectivité publique,306,2026-01-01,Virement,30
+C0702,Belgique,Flandre,Artisan,Toiture,2,2017-05-23,Virement,45
+C0703,Belgique,Wallonie,Entreprise,Plomberie et chauffage,108,2026-06-29,Virement,30
+C0704,Belgique,Wallonie,Entreprise,Toiture,20,2019-01-02,Virement,30
+C0705,France,Grand Est,Entreprise,Toiture,24,2020-03-22,Virement,45
+C0706,France,Grand Est,Collectivité,Collectivité publique,135,2023-09-15,Virement,30
+C0707,France,Hauts-de-France,Collectivité,Collectivité publique,134,2014-04-17,Virement,30
+C0708,France,Grand Est,Entreprise,Électricité,18,2014-04-14,Chèque,30
+C0709,Belgique,Wallonie,Artisan,Plomberie et chauffage,9,2023-07-13,Prélèvement,30
+C0710,France,Île-de-France,Artisan,Menuiserie,4,2020-02-20,Prélèvement,30
+C0711,France,Île-de-France,Entreprise,Électricité,45,2023-01-13,Prélèvement,30
+C0712,Belgique,Flandre,Entreprise,Menuiserie,17,2012-11-17,Virement,60
+C0713,France,Hauts-de-France,Artisan,Toiture,2,2013-03-10,Virement,45
+C0714,France,Hauts-de-France,Artisan,Électricité,1,2025-04-27,Virement,45
+C0715,France,Hauts-de-France,Entreprise,Plomberie et chauffage,19,2023-04-01,Virement,45
+C0716,France,Île-de-France,Artisan,Électricité,2,2023-05-22,Chèque,45
+C0717,France,Hauts-de-France,Artisan,Peinture et finitions,2,2024-02-28,Virement,30
+C0718,France,Île-de-France,Artisan,Menuiserie,7,2024-03-21,Virement,45
+C0719,France,Grand Est,Artisan,Électricité,1,2010-06-25,Prélèvement,60
+C0720,Belgique,Flandre,Artisan,Maçonnerie,2,2021-11-07,Virement,30
+C0721,France,Hauts-de-France,Artisan,Menuiserie,1,2014-01-06,Virement,60
+C0722,Belgique,Wallonie,Entreprise,Menuiserie,39,2026-03-23,Virement,45
+C0723,France,Hauts-de-France,Artisan,Peinture et finitions,6,2019-06-25,Virement,30
+C0724,Belgique,Bruxelles-Capitale,Artisan,Électricité,7,2026-01-20,Virement,30
+C0725,France,Hauts-de-France,Artisan,Plomberie et chauffage,9,2015-03-03,Chèque,30
+C0726,Belgique,Flandre,Artisan,Maçonnerie,8,2023-02-09,Virement,30
+C0727,France,Île-de-France,Artisan,Inconnu,9,2017-03-09,Virement,30
+C0728,Belgique,Wallonie,Entreprise,Toiture,20,2020-12-06,Virement,30
+C0729,Belgique,Wallonie,Entreprise,Électricité,20,2011-04-09,Virement,45
+C0730,France,Hauts-de-France,Artisan,Maçonnerie,2,2025-06-03,Chèque,30
+C0731,Belgique,Bruxelles-Capitale,Artisan,Toiture,2,2025-06-04,Virement,30
+C0732,France,Hauts-de-France,Entreprise,Plomberie et chauffage,29,2011-07-24,Virement,30
+C0733,France,Hauts-de-France,Artisan,Toiture,1,2023-10-16,Chèque,60
+C0734,Belgique,Wallonie,Artisan,Aménagement extérieur,7,2024-03-17,Virement,30
+C0735,Belgique,Bruxelles-Capitale,Entreprise,Aménagement extérieur,22,2024-07-29,Virement,30
+C0736,France,Normandie,Artisan,Toiture,9,2023-04-07,Chèque,30
+C0737,Belgique,Bruxelles-Capitale,Artisan,Toiture,6,2022-08-11,Virement,30
+C0738,France,Hauts-de-France,Entreprise,Peinture et finitions,17,2024-11-23,Prélèvement,30
+C0739,France,Grand Est,Collectivité,Collectivité publique,95,2009-12-28,Virement,30
+C0740,Belgique,Wallonie,Artisan,Maçonnerie,3,2018-01-04,Virement,30
+C0741,France,Hauts-de-France,Artisan,Plomberie et chauffage,2,2017-12-26,Virement,45
+C0742,France,Île-de-France,Artisan,Électricité,3,2023-09-29,Prélèvement,45
+C0743,France,Île-de-France,Artisan,Maçonnerie,4,2021-10-01,Chèque,45
+C0744,France,Île-de-France,Entreprise,Toiture,20,2021-08-24,Virement,30
+C0745,France,Grand Est,Artisan,Inconnu,5,2012-01-10,Carte,60
+C0746,France,Hauts-de-France,Artisan,Électricité,2,2017-09-04,Prélèvement,60
+C0747,Belgique,Wallonie,Artisan,Électricité,7,2021-03-23,Carte,45
+C0748,Belgique,Wallonie,Artisan,Électricité,6,2025-12-07,Prélèvement,30
+C0749,France,Hauts-de-France,Collectivité,Collectivité publique,60,2025-07-18,Virement,30
+C0750,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,18,2022-05-06,Carte,30
+C0751,Belgique,Wallonie,Artisan,Peinture et finitions,1,2021-07-07,Virement,30
+C0752,France,Grand Est,Entreprise,Plomberie et chauffage,22,2021-08-22,Virement,30
+C0753,Belgique,Wallonie,Entreprise,Menuiserie,21,2008-05-23,Virement,30
+C0754,France,Hauts-de-France,Entreprise,Maçonnerie,43,2021-04-23,Virement,60
+C0755,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,7,2025-05-17,Virement,30
+C0756,France,Normandie,Entreprise,Peinture et finitions,13,2011-10-07,Virement,30
+C0757,France,Île-de-France,Entreprise,Peinture et finitions,52,2021-10-16,Virement,45
+C0758,France,Normandie,Artisan,Maçonnerie,9,2020-02-10,Virement,30
+C0759,France,Hauts-de-France,Artisan,Toiture,3,2016-10-21,Virement,45
+C0760,France,Hauts-de-France,Entreprise,Maçonnerie,37,2017-03-08,Virement,30
+C0761,Belgique,Wallonie,Entreprise,Plomberie et chauffage,19,2009-01-08,Prélèvement,60
+C0762,Belgique,Bruxelles-Capitale,Artisan,Inconnu,9,2024-12-08,Virement,30
+C0763,Belgique,Wallonie,Artisan,Peinture et finitions,8,2023-08-21,Virement,30
+C0764,France,Île-de-France,Entreprise,Électricité,25,2019-03-01,Chèque,30
+C0765,Belgique,Bruxelles-Capitale,Entreprise,Aménagement extérieur,13,2013-11-23,Virement,30
+C0766,France,Hauts-de-France,Entreprise,Menuiserie,17,2020-07-14,Virement,30
+C0767,Belgique,Flandre,Entreprise,Menuiserie,76,2009-04-08,Virement,45
+C0768,Belgique,Wallonie,Artisan,Plomberie et chauffage,6,2019-05-16,Virement,30
+C0769,France,Hauts-de-France,Artisan,Toiture,1,2017-05-06,Virement,60
+C0770,Belgique,Wallonie,Artisan,Aménagement extérieur,2,2009-06-18,Virement,30
+C0771,Belgique,Flandre,Artisan,Maçonnerie,5,2024-02-19,Virement,30
+C0772,France,Île-de-France,Artisan,Peinture et finitions,3,2018-01-23,Carte,60
+C0773,France,Hauts-de-France,Entreprise,Plomberie et chauffage,24,2012-11-20,Carte,60
+C0774,France,Hauts-de-France,Artisan,Menuiserie,9,2010-12-22,Virement,45
+C0775,Belgique,Wallonie,Entreprise,Plomberie et chauffage,25,2009-04-10,Virement,60
+C0776,France,Hauts-de-France,Entreprise,Plomberie et chauffage,49,2024-01-12,Virement,30
+C0777,France,Hauts-de-France,Entreprise,Menuiserie,25,2023-09-21,Virement,45
+C0778,Belgique,Wallonie,Entreprise,Maçonnerie,47,2009-04-24,Virement,60
+C0779,France,Grand Est,Entreprise,Aménagement extérieur,20,2026-04-11,Chèque,60
+C0780,Belgique,Wallonie,Artisan,Électricité,4,2018-07-09,Virement,30
+C0781,France,Hauts-de-France,Entreprise,Électricité,26,2024-09-11,Virement,30
+C0782,France,Hauts-de-France,Entreprise,Maçonnerie,40,2023-08-08,Virement,30
+C0783,France,Grand Est,Artisan,Maçonnerie,4,2009-09-17,Virement,45
+C0784,France,Île-de-France,Artisan,Électricité,8,2024-09-22,Carte,45
+C0785,Belgique,Wallonie,Entreprise,Aménagement extérieur,15,2023-05-03,Virement,45
+C0786,Belgique,Wallonie,Entreprise,Aménagement extérieur,16,2023-04-18,Prélèvement,30
+C0787,France,Hauts-de-France,Artisan,Maçonnerie,8,2024-09-08,Virement,30
+C0788,France,Hauts-de-France,Artisan,Électricité,7,2008-06-16,Virement,30
+C0789,Belgique,Wallonie,Artisan,Peinture et finitions,8,2024-08-26,Virement,45
+C0790,France,Grand Est,Entreprise,Maçonnerie,34,2025-07-31,Virement,45
+C0791,France,Hauts-de-France,Entreprise,Maçonnerie,34,2026-03-01,Virement,30
+C0792,France,Hauts-de-France,Entreprise,Maçonnerie,15,2016-01-03,Chèque,60
+C0793,France,Normandie,Entreprise,Électricité,17,2023-02-27,Virement,60
+C0794,Belgique,Bruxelles-Capitale,Entreprise,Toiture,14,2025-08-29,Prélèvement,30
+C0795,France,Hauts-de-France,Artisan,Toiture,9,2025-08-11,Carte,45
+C0796,France,Hauts-de-France,Artisan,Électricité,8,2010-03-22,Virement,30
+C0797,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,5,2013-08-17,Virement,45
+C0798,France,Hauts-de-France,Entreprise,Maçonnerie,23,2024-07-23,Chèque,45
+C0799,France,Hauts-de-France,Collectivité,Collectivité publique,286,2025-01-25,Virement,30
+C0800,France,Grand Est,Entreprise,Plomberie et chauffage,15,2023-12-02,Virement,45
+C0801,France,Hauts-de-France,Artisan,Inconnu,7,2023-06-23,Virement,45
+C0802,France,Hauts-de-France,Artisan,Électricité,9,2020-10-25,Virement,30
+C0803,France,Hauts-de-France,Entreprise,Menuiserie,31,2024-11-13,Virement,30
+C0804,France,Île-de-France,Entreprise,Toiture,73,2008-09-08,Virement,45
+C0805,Belgique,Flandre,Artisan,Électricité,5,2026-06-15,Virement,30
+C0806,Belgique,Flandre,Entreprise,Toiture,15,2015-12-08,Virement,45
+C0807,France,Hauts-de-France,Artisan,Inconnu,4,2015-05-15,Carte,45
+C0808,France,Île-de-France,Artisan,Maçonnerie,4,2025-02-24,Virement,30
+C0809,Belgique,Flandre,Entreprise,Maçonnerie,31,2016-01-10,Carte,30
+C0810,France,Normandie,Artisan,Peinture et finitions,7,2011-06-20,Virement,45
+C0811,Belgique,Wallonie,Artisan,Menuiserie,5,2011-11-25,Virement,45
+C0812,Belgique,Wallonie,Artisan,Toiture,3,2012-12-08,Virement,45
+C0813,France,Normandie,Artisan,Toiture,4,2023-09-08,Virement,30
+C0814,France,Grand Est,Entreprise,Maçonnerie,31,2021-11-27,Virement,60
+C0815,Belgique,Wallonie,Entreprise,Toiture,46,2018-10-16,Virement,60
+C0816,Belgique,Flandre,Entreprise,Électricité,13,2010-06-04,Virement,30
+C0817,France,Grand Est,Entreprise,Plomberie et chauffage,81,2025-01-17,Virement,30
+C0818,France,Grand Est,Entreprise,Maçonnerie,68,2020-12-25,Virement,60
+C0819,Belgique,Wallonie,Artisan,Menuiserie,9,2017-12-05,Prélèvement,45
+C0820,Belgique,Wallonie,Entreprise,Toiture,22,2009-07-14,Virement,30
+C0821,France,Île-de-France,Entreprise,Aménagement extérieur,62,2025-02-20,Carte,60
+C0822,Belgique,Flandre,Artisan,Plomberie et chauffage,2,2024-07-24,Virement,30
+C0823,France,Hauts-de-France,Artisan,Maçonnerie,5,2022-10-24,Virement,30
+C0824,France,Grand Est,Artisan,Toiture,8,2010-10-31,Virement,30
+C0825,Belgique,Wallonie,Entreprise,Menuiserie,24,2024-04-26,Prélèvement,30
+C0826,Belgique,Wallonie,Artisan,Électricité,3,2010-01-19,Virement,30
+C0827,France,Île-de-France,Entreprise,Maçonnerie,29,2016-06-24,Virement,60
+C0828,France,Hauts-de-France,Collectivité,Collectivité publique,50,2017-07-08,Virement,30
+C0829,France,Hauts-de-France,Entreprise,Électricité,91,2020-11-09,Chèque,30
+C0830,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,1,2011-08-08,Virement,30
+C0831,Belgique,Wallonie,Entreprise,Menuiserie,27,2012-04-25,Virement,60
+C0832,Belgique,Wallonie,Entreprise,Toiture,22,2024-01-15,Virement,45
+C0833,France,Normandie,Entreprise,Maçonnerie,25,2011-01-19,Virement,30
+C0834,France,Hauts-de-France,Entreprise,Toiture,12,2017-05-10,Virement,30
+C0835,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2026-03-15,Virement,30
+C0836,France,Hauts-de-France,Artisan,Maçonnerie,4,2012-08-21,Virement,30
+C0837,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,27,2021-11-17,Prélèvement,45
+C0838,France,Hauts-de-France,Entreprise,Plomberie et chauffage,39,2021-12-16,Prélèvement,45
+C0839,Belgique,Wallonie,Entreprise,Maçonnerie,109,2016-08-02,Prélèvement,60
+C0840,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2017-11-07,Prélèvement,30
+C0841,France,Hauts-de-France,Artisan,Maçonnerie,3,2024-12-21,Virement,30
+C0842,France,Hauts-de-France,Entreprise,Plomberie et chauffage,16,2017-03-22,Virement,30
+C0843,France,Hauts-de-France,Entreprise,Maçonnerie,29,2010-02-14,Virement,45
+C0844,Belgique,Flandre,Artisan,Maçonnerie,6,2024-09-26,Prélèvement,30
+C0845,Belgique,Wallonie,Artisan,Menuiserie,2,2025-01-14,Virement,60
+C0846,France,Hauts-de-France,Collectivité,Collectivité publique,36,2013-11-13,Virement,30
+C0847,France,Normandie,Artisan,Plomberie et chauffage,7,2019-02-09,Carte,45
+C0848,France,Normandie,Entreprise,Électricité,13,2010-04-04,Virement,45
+C0849,Belgique,Wallonie,Entreprise,Plomberie et chauffage,33,2020-03-23,Virement,60
+C0850,Belgique,Wallonie,Artisan,Inconnu,8,2019-12-22,Virement,30
+C0851,Belgique,Wallonie,Collectivité,Collectivité publique,78,2019-06-09,Virement,30
+C0852,Belgique,Flandre,Entreprise,Peinture et finitions,18,2016-05-29,Virement,60
+C0853,France,Île-de-France,Entreprise,Maçonnerie,23,2023-05-23,Virement,30
+C0854,Belgique,Wallonie,Collectivité,Collectivité publique,140,2023-11-19,Virement,30
+C0855,France,Normandie,Entreprise,Menuiserie,25,2025-08-21,Virement,30
+C0856,Belgique,Wallonie,Entreprise,Aménagement extérieur,17,2023-04-09,Virement,30
+C0857,France,Hauts-de-France,Artisan,Toiture,7,2010-02-15,Virement,45
+C0858,France,Hauts-de-France,Artisan,Maçonnerie,9,2008-09-10,Carte,30
+C0859,Belgique,Wallonie,Entreprise,Électricité,22,2016-08-10,Virement,30
+C0860,France,Hauts-de-France,Artisan,Toiture,6,2010-08-03,Virement,60
+C0861,France,Hauts-de-France,Artisan,Menuiserie,2,2010-08-10,Virement,30
+C0862,France,Normandie,Entreprise,Plomberie et chauffage,25,2024-07-05,Virement,60
+C0863,Belgique,Wallonie,Entreprise,Plomberie et chauffage,43,2022-08-06,Virement,30
+C0864,Belgique,Flandre,Artisan,Plomberie et chauffage,8,2012-08-13,Virement,30
+C0865,France,Île-de-France,Artisan,Maçonnerie,1,2023-09-12,Virement,30
+C0866,France,Hauts-de-France,Artisan,Menuiserie,3,2026-04-28,Virement,60
+C0867,Belgique,Wallonie,Artisan,Inconnu,3,2014-07-29,Virement,60
+C0868,France,Hauts-de-France,Artisan,Plomberie et chauffage,6,2025-04-07,Chèque,45
+C0869,France,Grand Est,Artisan,Toiture,2,2020-10-19,Carte,45
+C0870,France,Grand Est,Artisan,Maçonnerie,4,2020-06-29,Virement,45
+C0871,Belgique,Wallonie,Entreprise,Maçonnerie,12,2013-04-15,Virement,30
+C0872,France,Normandie,Artisan,Plomberie et chauffage,4,2012-01-09,Virement,45
+C0873,France,Hauts-de-France,Artisan,Menuiserie,8,2010-12-07,Chèque,60
+C0874,Belgique,Bruxelles-Capitale,Entreprise,Toiture,30,2020-01-06,Virement,60
+C0875,Belgique,Wallonie,Artisan,Menuiserie,8,2026-03-20,Carte,45
+C0876,France,Hauts-de-France,Entreprise,Menuiserie,24,2017-03-05,Virement,30
+C0877,France,Grand Est,Entreprise,Toiture,20,2023-02-25,Virement,45
+C0878,France,Hauts-de-France,Entreprise,Plomberie et chauffage,49,2016-03-04,Virement,30
+C0879,France,Hauts-de-France,Artisan,Électricité,4,2015-01-17,Chèque,60
+C0880,France,Hauts-de-France,Entreprise,Plomberie et chauffage,15,2019-09-23,Chèque,30
+C0881,France,Île-de-France,Collectivité,Collectivité publique,84,2018-05-22,Virement,30
+C0882,France,Normandie,Artisan,Maçonnerie,6,2016-05-18,Virement,45
+C0883,Belgique,Wallonie,Artisan,Aménagement extérieur,9,2025-08-29,Virement,60
+C0884,France,Hauts-de-France,Artisan,Électricité,1,2024-03-11,Virement,30
+C0885,Belgique,Wallonie,Entreprise,Électricité,35,2011-10-17,Virement,45
+C0886,Belgique,Wallonie,Entreprise,Plomberie et chauffage,36,2018-02-05,Virement,30
+C0887,Belgique,Bruxelles-Capitale,Entreprise,Menuiserie,16,2019-11-29,Carte,30
+C0888,France,Grand Est,Artisan,Aménagement extérieur,5,2010-11-17,Virement,45
+C0889,France,Hauts-de-France,Artisan,Électricité,9,2022-07-19,Virement,30
+C0890,Belgique,Flandre,Entreprise,Électricité,26,2015-05-18,Prélèvement,30
+C0891,France,Île-de-France,Artisan,Maçonnerie,1,2012-12-29,Virement,45
+C0892,Belgique,Bruxelles-Capitale,Artisan,Toiture,5,2011-06-06,Virement,30
+C0893,Belgique,Flandre,Entreprise,Maçonnerie,30,2010-08-10,Carte,30
+C0894,France,Hauts-de-France,Artisan,Maçonnerie,8,2026-06-30,Virement,30
+C0895,Belgique,Flandre,Artisan,Toiture,1,2026-02-17,Virement,30
+C0896,Belgique,Wallonie,Artisan,Toiture,8,2018-07-24,Carte,30
+C0897,Belgique,Wallonie,Entreprise,Inconnu,26,2011-07-04,Virement,60
+C0898,France,Île-de-France,Entreprise,Aménagement extérieur,16,2013-11-01,Virement,30
+C0899,Belgique,Wallonie,Entreprise,Maçonnerie,13,2015-05-14,Prélèvement,60
+C0900,France,Hauts-de-France,Artisan,Maçonnerie,3,2019-01-02,Virement,30
+C0901,France,Île-de-France,Entreprise,Électricité,22,2023-09-12,Virement,45
+C0902,Belgique,Wallonie,Artisan,Toiture,1,2025-09-13,Virement,30
+C0903,France,Grand Est,Artisan,Menuiserie,9,2010-11-14,Chèque,30
+C0904,France,Grand Est,Artisan,Aménagement extérieur,7,2011-09-14,Virement,30
+C0905,France,Hauts-de-France,Artisan,Plomberie et chauffage,2,2008-05-15,Virement,45
+C0906,France,Hauts-de-France,Entreprise,Menuiserie,23,2019-09-15,Chèque,60
+C0907,Belgique,Flandre,Entreprise,Aménagement extérieur,38,2021-01-04,Prélèvement,60
+C0908,France,Hauts-de-France,Entreprise,Maçonnerie,84,2013-05-07,Virement,45
+C0909,France,Grand Est,Entreprise,Plomberie et chauffage,126,2012-08-10,Prélèvement,60
+C0910,France,Île-de-France,Artisan,Aménagement extérieur,3,2010-09-21,Virement,30
+C0911,Belgique,Bruxelles-Capitale,Entreprise,Peinture et finitions,24,2012-07-02,Virement,30
+C0912,Belgique,Flandre,Entreprise,Peinture et finitions,11,2021-06-29,Virement,30
+C0913,France,Grand Est,Entreprise,Plomberie et chauffage,88,2021-04-27,Prélèvement,30
+C0914,Belgique,Wallonie,Entreprise,Maçonnerie,18,2023-05-28,Carte,30
+C0915,France,Grand Est,Artisan,Maçonnerie,1,2021-10-28,Prélèvement,30
+C0916,France,Grand Est,Artisan,Maçonnerie,8,2022-01-31,Virement,30
+C0917,Belgique,Wallonie,Entreprise,Menuiserie,48,2023-07-25,Prélèvement,30
+C0918,France,Normandie,Entreprise,Toiture,33,2016-12-14,Chèque,60
+C0919,Belgique,Wallonie,Entreprise,Maçonnerie,175,2019-11-20,Carte,30
+C0920,France,Grand Est,Entreprise,Peinture et finitions,30,2024-12-09,Virement,60
+C0921,France,Hauts-de-France,Entreprise,Menuiserie,28,2023-04-25,Virement,30
+C0922,France,Normandie,Entreprise,Maçonnerie,35,2016-08-11,Prélèvement,60
+C0923,France,Grand Est,Artisan,Électricité,9,2023-10-12,Chèque,30
+C0924,Belgique,Flandre,Entreprise,Électricité,32,2018-12-16,Virement,60
+C0925,Belgique,Wallonie,Entreprise,Menuiserie,17,2018-11-09,Virement,45
+C0926,France,Hauts-de-France,Artisan,Maçonnerie,6,2015-10-05,Virement,60
+C0927,France,Hauts-de-France,Artisan,Plomberie et chauffage,5,2025-05-11,Virement,30
+C0928,France,Hauts-de-France,Entreprise,Menuiserie,35,2014-06-19,Carte,30
+C0929,France,Île-de-France,Artisan,Électricité,7,2018-01-09,Carte,30
+C0930,Belgique,Flandre,Entreprise,Électricité,33,2016-12-15,Virement,45
+C0931,Belgique,Wallonie,Artisan,Menuiserie,6,2023-09-06,Carte,60
+C0932,Belgique,Wallonie,Artisan,Plomberie et chauffage,3,2016-01-27,Prélèvement,30
+C0933,France,Hauts-de-France,Artisan,Plomberie et chauffage,2,2025-04-13,Virement,45
+C0934,Belgique,Wallonie,Entreprise,Plomberie et chauffage,56,2022-01-23,Virement,45
+C0935,France,Grand Est,Entreprise,Peinture et finitions,14,2017-02-22,Virement,45
+C0936,France,Grand Est,Entreprise,Peinture et finitions,22,2021-06-30,Virement,30
+C0937,Belgique,Bruxelles-Capitale,Artisan,Inconnu,5,2024-08-17,Prélèvement,60
+C0938,Belgique,Wallonie,Artisan,Toiture,3,2024-12-17,Virement,30
+C0939,France,Île-de-France,Artisan,Menuiserie,1,2017-04-05,Chèque,45
+C0940,Belgique,Bruxelles-Capitale,Artisan,Plomberie et chauffage,2,2010-12-03,Virement,30
+C0941,Belgique,Flandre,Collectivité,Collectivité publique,61,2010-05-01,Virement,30
+C0942,Belgique,Wallonie,Entreprise,Aménagement extérieur,127,2023-09-20,Prélèvement,45
+C0943,France,Grand Est,Entreprise,Électricité,45,2024-05-26,Virement,30
+C0944,France,Hauts-de-France,Artisan,Électricité,9,2018-03-28,Virement,30
+C0945,France,Hauts-de-France,Artisan,Maçonnerie,6,2015-03-09,Prélèvement,30
+C0946,France,Normandie,Artisan,Maçonnerie,2,2018-03-11,Virement,60
+C0947,France,Grand Est,Entreprise,Plomberie et chauffage,28,2015-11-18,Virement,60
+C0948,Belgique,Wallonie,Entreprise,Maçonnerie,36,2025-08-28,Prélèvement,60
+C0949,France,Hauts-de-France,Collectivité,Collectivité publique,48,2024-05-11,Virement,30
+C0950,France,Hauts-de-France,Entreprise,Menuiserie,40,2026-01-19,Virement,30
+C0951,Belgique,Flandre,Artisan,Plomberie et chauffage,3,2018-01-30,Virement,45
+C0952,Belgique,Flandre,Artisan,Plomberie et chauffage,4,2025-05-31,Virement,60
+C0953,France,Grand Est,Artisan,Toiture,9,2021-04-07,Chèque,60
+C0954,France,Hauts-de-France,Artisan,Peinture et finitions,4,2022-10-25,Carte,30
+C0955,Belgique,Wallonie,Entreprise,Toiture,43,2023-02-11,Carte,45
+C0956,France,Hauts-de-France,Entreprise,Menuiserie,38,2009-09-05,Prélèvement,30
+C0957,France,Hauts-de-France,Entreprise,Maçonnerie,16,2025-07-08,Virement,30
+C0958,France,Normandie,Artisan,Maçonnerie,5,2018-07-24,Prélèvement,60
+C0959,France,Grand Est,Entreprise,Plomberie et chauffage,20,2017-01-26,Prélèvement,30
+C0960,France,Île-de-France,Entreprise,Peinture et finitions,15,2024-09-29,Virement,30
+C0961,Belgique,Wallonie,Artisan,Plomberie et chauffage,2,2017-08-21,Virement,30
+C0962,France,Normandie,Entreprise,Peinture et finitions,61,2022-05-01,Virement,30
+C0963,France,Hauts-de-France,Artisan,Toiture,3,2023-04-25,Virement,60
+C0964,France,Île-de-France,Artisan,Inconnu,8,2014-04-11,Virement,45
+C0965,France,Grand Est,Entreprise,Maçonnerie,33,2020-02-25,Virement,30
+C0966,Belgique,Wallonie,Artisan,Maçonnerie,2,2012-08-30,Prélèvement,45
+C0967,France,Grand Est,Artisan,Toiture,6,2009-02-28,Virement,30
+C0968,France,Normandie,Entreprise,Électricité,23,2017-05-30,Virement,60
+C0969,Belgique,Wallonie,Artisan,Plomberie et chauffage,6,2009-12-04,Carte,60
+C0970,Belgique,Wallonie,Artisan,Aménagement extérieur,1,2008-10-06,Virement,60
+C0971,France,Hauts-de-France,Entreprise,Menuiserie,52,2016-07-17,Virement,45
+C0972,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,7,2021-12-11,Carte,60
+C0973,Belgique,Flandre,Artisan,Peinture et finitions,9,2024-09-14,Carte,60
+C0974,France,Grand Est,Artisan,Toiture,9,2025-07-03,Virement,60
+C0975,France,Grand Est,Collectivité,Collectivité publique,65,2025-11-06,Virement,30
+C0976,Belgique,Wallonie,Artisan,Maçonnerie,7,2019-12-30,Prélèvement,45
+C0977,France,Hauts-de-France,Entreprise,Plomberie et chauffage,22,2012-05-15,Virement,60
+C0978,France,Grand Est,Entreprise,Toiture,19,2025-11-03,Prélèvement,30
+C0979,France,Grand Est,Entreprise,Électricité,17,2023-08-19,Prélèvement,30
+C0980,France,Normandie,Artisan,Aménagement extérieur,9,2024-09-17,Carte,60
+C0981,France,Île-de-France,Artisan,Maçonnerie,2,2020-12-21,Chèque,45
+C0982,France,Hauts-de-France,Entreprise,Maçonnerie,39,2023-01-24,Carte,45
+C0983,France,Hauts-de-France,Entreprise,Menuiserie,14,2012-12-27,Virement,30
+C0984,France,Normandie,Artisan,Maçonnerie,4,2018-03-04,Virement,30
+C0985,France,Île-de-France,Artisan,Toiture,5,2015-11-24,Chèque,60
+C0986,Belgique,Flandre,Artisan,Électricité,4,2018-05-29,Virement,60
+C0987,France,Hauts-de-France,Entreprise,Maçonnerie,24,2023-08-03,Virement,45
+C0988,France,Hauts-de-France,Entreprise,Menuiserie,24,2009-12-11,Virement,30
+C0989,France,Grand Est,Entreprise,Maçonnerie,13,2009-12-03,Virement,45
+C0990,France,Hauts-de-France,Artisan,Menuiserie,4,2011-08-01,Prélèvement,45
+C0991,Belgique,Wallonie,Artisan,Peinture et finitions,6,2018-01-29,Virement,45
+C0992,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,8,2014-06-06,Virement,30
+C0993,France,Hauts-de-France,Artisan,Inconnu,3,2025-10-31,Virement,45
+C0994,France,Hauts-de-France,Collectivité,Collectivité publique,191,2024-04-11,Virement,30
+C0995,Belgique,Wallonie,Entreprise,Plomberie et chauffage,18,2024-01-03,Virement,30
+C0996,France,Île-de-France,Entreprise,Aménagement extérieur,27,2018-11-25,Virement,45
+C0997,Belgique,Flandre,Entreprise,Plomberie et chauffage,15,2008-12-09,Prélèvement,30
+C0998,France,Hauts-de-France,Artisan,Maçonnerie,6,2015-05-09,Virement,30
+C0999,France,Grand Est,Artisan,Peinture et finitions,7,2019-03-13,Chèque,45
+C1000,France,Normandie,Entreprise,Peinture et finitions,13,2025-12-12,Virement,30
+C1001,Belgique,Flandre,Collectivité,Collectivité publique,70,2024-07-16,Virement,30
+C1002,France,Hauts-de-France,Entreprise,Maçonnerie,23,2024-08-17,Virement,60
+C1003,France,Hauts-de-France,Entreprise,Menuiserie,87,2025-10-10,Virement,60
+C1004,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2019-11-25,Carte,60
+C1005,France,Grand Est,Collectivité,Collectivité publique,40,2026-06-08,Virement,30
+C1006,France,Grand Est,Collectivité,Collectivité publique,77,2017-07-31,Virement,30
+C1007,France,Île-de-France,Artisan,Menuiserie,1,2025-11-13,Chèque,30
+C1008,France,Grand Est,Entreprise,Menuiserie,23,2024-08-10,Virement,45
+C1009,Belgique,Wallonie,Collectivité,Collectivité publique,83,2018-11-04,Virement,30
+C1010,Belgique,Bruxelles-Capitale,Artisan,Électricité,7,2021-07-26,Virement,30
+C1011,France,Grand Est,Artisan,Aménagement extérieur,1,2018-05-20,Virement,30
+C1012,Belgique,Flandre,Entreprise,Peinture et finitions,35,2026-03-27,Prélèvement,45
+C1013,Belgique,Bruxelles-Capitale,Artisan,Menuiserie,1,2024-09-06,Virement,30
+C1014,Belgique,Wallonie,Artisan,Toiture,3,2016-06-21,Virement,45
+C1015,France,Hauts-de-France,Artisan,Plomberie et chauffage,9,2025-03-04,Virement,45
+C1016,Belgique,Wallonie,Artisan,Toiture,4,2015-01-25,Virement,60
+C1017,France,Île-de-France,Artisan,Peinture et finitions,7,2020-01-16,Virement,30
+C1018,Belgique,Bruxelles-Capitale,Artisan,Peinture et finitions,7,2021-09-05,Virement,60
+C1019,France,Grand Est,Artisan,Toiture,3,2026-04-23,Virement,30
+C1020,France,Hauts-de-France,Artisan,Maçonnerie,3,2026-01-28,Virement,30
+C1021,Belgique,Wallonie,Artisan,Maçonnerie,3,2009-08-14,Prélèvement,30
+C1022,Belgique,Wallonie,Entreprise,Maçonnerie,11,2024-03-18,Virement,45
+C1023,France,Grand Est,Artisan,Inconnu,2,2016-04-22,Virement,30
+C1024,France,Grand Est,Artisan,Maçonnerie,6,2023-02-03,Chèque,30
+C1025,France,Hauts-de-France,Artisan,Toiture,1,2023-08-06,Chèque,30
+C1026,France,Grand Est,Entreprise,Menuiserie,45,2026-06-03,Virement,30
+C1027,France,Grand Est,Artisan,Toiture,7,2020-05-10,Chèque,45
+C1028,France,Île-de-France,Artisan,Maçonnerie,5,2011-06-04,Virement,30
+C1029,Belgique,Wallonie,Entreprise,Maçonnerie,17,2024-05-29,Prélèvement,60
+C1030,France,Île-de-France,Entreprise,Plomberie et chauffage,33,2023-04-01,Virement,60
+C1031,Belgique,Wallonie,Entreprise,Toiture,18,2022-08-11,Virement,45
+C1032,France,Hauts-de-France,Artisan,Menuiserie,7,2026-02-22,Virement,45
+C1033,Belgique,Wallonie,Artisan,Maçonnerie,9,2023-01-13,Virement,60
+C1034,Belgique,Flandre,Artisan,Maçonnerie,7,2017-10-21,Virement,30
+C1035,France,Île-de-France,Artisan,Maçonnerie,1,2015-10-28,Virement,45
+C1036,Belgique,Wallonie,Entreprise,Électricité,58,2020-08-06,Virement,60
+C1037,France,Normandie,Artisan,Plomberie et chauffage,4,2014-06-16,Virement,60
+C1038,France,Normandie,Entreprise,Aménagement extérieur,33,2025-10-21,Chèque,45
+C1039,Belgique,Wallonie,Entreprise,Plomberie et chauffage,26,2024-03-08,Virement,45
+C1040,Belgique,Bruxelles-Capitale,Artisan,Électricité,6,2010-08-06,Prélèvement,30
+C1041,France,Île-de-France,Artisan,Aménagement extérieur,8,2009-04-04,Virement,30
+C1042,France,Grand Est,Collectivité,Collectivité publique,110,2025-03-30,Virement,30
+C1043,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,4,2016-10-20,Virement,30
+C1044,France,Hauts-de-France,Entreprise,Plomberie et chauffage,22,2014-06-02,Virement,30
+C1045,France,Île-de-France,Artisan,Maçonnerie,5,2017-06-03,Virement,30
+C1046,France,Grand Est,Artisan,Aménagement extérieur,9,2021-03-18,Virement,45
+C1047,France,Normandie,Artisan,Menuiserie,3,2021-07-10,Chèque,45
+C1048,France,Normandie,Artisan,Toiture,1,2017-02-17,Virement,30
+C1049,France,Normandie,Artisan,Inconnu,3,2022-04-15,Chèque,45
+C1050,Belgique,Wallonie,Entreprise,Plomberie et chauffage,31,2016-04-09,Virement,30
+C1051,France,Île-de-France,Entreprise,Électricité,36,2025-02-12,Virement,60
+C1052,Belgique,Wallonie,Artisan,Menuiserie,4,2021-10-22,Virement,60
+C1053,France,Hauts-de-France,Artisan,Peinture et finitions,2,2009-12-30,Chèque,45
+C1054,Belgique,Wallonie,Entreprise,Maçonnerie,13,2018-05-05,Virement,45
+C1055,Belgique,Bruxelles-Capitale,Collectivité,Collectivité publique,88,2014-07-21,Virement,30
+C1056,France,Hauts-de-France,Artisan,Plomberie et chauffage,5,2019-08-23,Virement,30
+C1057,Belgique,Wallonie,Artisan,Plomberie et chauffage,5,2026-01-22,Virement,45
+C1058,France,Hauts-de-France,Entreprise,Maçonnerie,32,2022-08-24,Prélèvement,30
+C1059,Belgique,Wallonie,Entreprise,Maçonnerie,40,2018-01-22,Virement,30
+C1060,France,Hauts-de-France,Artisan,Maçonnerie,2,2011-10-19,Virement,45
+C1061,France,Hauts-de-France,Entreprise,Plomberie et chauffage,20,2011-10-16,Chèque,30
+C1062,France,Normandie,Artisan,Électricité,3,2018-07-11,Virement,30
+C1063,France,Île-de-France,Artisan,Maçonnerie,3,2012-07-22,Carte,30
+C1064,Belgique,Wallonie,Artisan,Maçonnerie,6,2021-04-07,Virement,60
+C1065,France,Île-de-France,Collectivité,Collectivité publique,98,2025-05-26,Virement,30
+C1066,France,Normandie,Entreprise,Maçonnerie,20,2023-06-07,Prélèvement,45
+C1067,France,Hauts-de-France,Artisan,Plomberie et chauffage,5,2018-03-27,Virement,30
+C1068,Belgique,Wallonie,Artisan,Toiture,4,2019-08-12,Virement,30
+C1069,France,Grand Est,Artisan,Peinture et finitions,2,2021-12-05,Virement,30
+C1070,France,Normandie,Entreprise,Toiture,16,2017-03-05,Virement,30
+C1071,France,Hauts-de-France,Artisan,Aménagement extérieur,3,2025-09-02,Virement,45
+C1072,France,Grand Est,Entreprise,Menuiserie,17,2011-06-01,Virement,30
+C1073,Belgique,Wallonie,Entreprise,Inconnu,23,2010-07-28,Virement,45
+C1074,Belgique,Flandre,Artisan,Plomberie et chauffage,4,2015-08-03,Virement,30
+C1075,France,Grand Est,Entreprise,Menuiserie,59,2017-01-15,Prélèvement,60
+C1076,France,Grand Est,Entreprise,Maçonnerie,27,2025-08-19,Virement,45
+C1077,France,Normandie,Entreprise,Aménagement extérieur,15,2012-09-21,Virement,30
+C1078,France,Hauts-de-France,Entreprise,Maçonnerie,14,2022-10-22,Chèque,30
+C1079,France,Grand Est,Entreprise,Peinture et finitions,27,2009-01-22,Virement,30
+C1080,France,Grand Est,Artisan,Menuiserie,3,2025-02-14,Prélèvement,60
+C1081,France,Grand Est,Artisan,Maçonnerie,4,2014-03-07,Virement,30
+C1082,Belgique,Wallonie,Artisan,Aménagement extérieur,3,2019-01-19,Virement,30
+C1083,Belgique,Flandre,Artisan,Aménagement extérieur,8,2019-10-21,Virement,45
+C1084,Belgique,Flandre,Entreprise,Menuiserie,24,2022-04-29,Virement,30
+C1085,Belgique,Bruxelles-Capitale,Artisan,Électricité,3,2023-11-05,Prélèvement,45
+C1086,France,Hauts-de-France,Entreprise,Peinture et finitions,17,2015-04-14,Virement,30
+C1087,France,Île-de-France,Artisan,Menuiserie,7,2011-06-21,Virement,30
+C1088,France,Grand Est,Artisan,Peinture et finitions,7,2022-03-18,Virement,30
+C1089,France,Grand Est,Entreprise,Toiture,13,2025-06-14,Virement,60
+C1090,France,Hauts-de-France,Entreprise,Maçonnerie,11,2018-03-30,Chèque,30
+C1091,Belgique,Wallonie,Artisan,Maçonnerie,2,2014-04-23,Virement,45
+C1092,France,Île-de-France,Artisan,Menuiserie,2,2014-12-02,Virement,30
+C1093,France,Hauts-de-France,Artisan,Maçonnerie,6,2023-07-20,Virement,30
+C1094,France,Hauts-de-France,Artisan,Peinture et finitions,9,2024-02-26,Carte,30
+C1095,Belgique,Wallonie,Entreprise,Peinture et finitions,65,2018-08-30,Prélèvement,30
+C1096,Belgique,Wallonie,Entreprise,Menuiserie,21,2009-04-25,Virement,30
+C1097,France,Hauts-de-France,Entreprise,Toiture,31,2021-08-18,Carte,30
+C1098,France,Normandie,Artisan,Plomberie et chauffage,4,2022-08-18,Prélèvement,60
+C1099,Belgique,Wallonie,Artisan,Peinture et finitions,6,2010-02-07,Carte,45
+C1100,Belgique,Wallonie,Artisan,Plomberie et chauffage,4,2009-10-16,Virement,45
+C1101,France,Grand Est,Entreprise,Maçonnerie,14,2011-02-25,Virement,60
+C1102,France,Hauts-de-France,Entreprise,Plomberie et chauffage,55,2018-02-16,Chèque,60
+C1103,France,Île-de-France,Artisan,Aménagement extérieur,9,2019-11-10,Carte,60
+C1104,Belgique,Flandre,Entreprise,Maçonnerie,32,2019-02-19,Virement,30
+C1105,Belgique,Wallonie,Artisan,Toiture,3,2024-12-06,Virement,60
+C1106,France,Hauts-de-France,Artisan,Électricité,4,2025-11-03,Carte,30
+C1107,France,Hauts-de-France,Entreprise,Inconnu,32,2021-09-12,Virement,30
+C1108,France,Grand Est,Artisan,Maçonnerie,2,2025-08-12,Virement,45
+C1109,Belgique,Wallonie,Artisan,Toiture,6,2010-05-09,Virement,45
+C1110,France,Grand Est,Entreprise,Menuiserie,21,2025-12-08,Virement,30
+C1111,Belgique,Flandre,Artisan,Peinture et finitions,9,2010-01-03,Virement,30
+C1112,Belgique,Wallonie,Collectivité,Collectivité publique,290,2023-04-28,Virement,30
+C1113,Belgique,Wallonie,Artisan,Menuiserie,8,2014-07-19,Virement,30
+C1114,France,Grand Est,Entreprise,Plomberie et chauffage,25,2022-08-06,Virement,60
+C1115,France,Hauts-de-France,Entreprise,Inconnu,14,2025-07-28,Virement,45
+C1116,France,Île-de-France,Artisan,Inconnu,9,2023-07-25,Virement,30
+C1117,Belgique,Flandre,Entreprise,Toiture,47,2018-07-18,Virement,30
+C1118,France,Hauts-de-France,Entreprise,Maçonnerie,21,2025-04-02,Virement,30
+C1119,Belgique,Bruxelles-Capitale,Artisan,Maçonnerie,3,2014-03-25,Virement,45
+C1120,France,Hauts-de-France,Entreprise,Plomberie et chauffage,19,2012-02-07,Carte,30
+C1121,France,Hauts-de-France,Artisan,Plomberie et chauffage,7,2021-09-16,Chèque,30
+C1122,France,Grand Est,Artisan,Aménagement extérieur,7,2023-11-01,Virement,60
+C1123,France,Île-de-France,Artisan,Toiture,2,2020-11-10,Virement,30
+C1124,Belgique,Flandre,Artisan,Aménagement extérieur,7,2015-05-21,Virement,45
+C1125,France,Hauts-de-France,Artisan,Maçonnerie,9,2015-05-20,Prélèvement,30
+C1126,Belgique,Flandre,Artisan,Menuiserie,8,2025-08-28,Virement,60
+C1127,Belgique,Wallonie,Entreprise,Plomberie et chauffage,12,2021-03-26,Virement,30
+C1128,Belgique,Wallonie,Entreprise,Plomberie et chauffage,34,2023-09-17,Virement,30
+C1129,France,Grand Est,Entreprise,Maçonnerie,19,2022-10-25,Prélèvement,30
+C1130,France,Grand Est,Artisan,Toiture,1,2010-11-02,Virement,30
+C1131,France,Hauts-de-France,Entreprise,Plomberie et chauffage,13,2023-06-14,Chèque,30
+C1132,France,Île-de-France,Artisan,Aménagement extérieur,9,2018-06-27,Virement,30
+C1133,France,Hauts-de-France,Entreprise,Inconnu,19,2024-03-06,Chèque,30
+C1134,France,Grand Est,Entreprise,Menuiserie,51,2022-11-10,Prélèvement,45
+C1135,France,Grand Est,Entreprise,Électricité,28,2011-03-13,Virement,60
+C1136,Belgique,Flandre,Artisan,Menuiserie,4,2026-03-02,Virement,30
+C1137,Belgique,Flandre,Entreprise,Plomberie et chauffage,45,2021-04-29,Virement,30
+C1138,France,Normandie,Artisan,Électricité,3,2021-06-02,Carte,30
+C1139,Belgique,Wallonie,Entreprise,Plomberie et chauffage,31,2026-01-17,Virement,60
+C1140,Belgique,Flandre,Entreprise,Inconnu,20,2014-04-13,Prélèvement,30
+C1141,Belgique,Wallonie,Entreprise,Toiture,51,2025-10-11,Carte,30
+C1142,Belgique,Wallonie,Entreprise,Maçonnerie,12,2026-02-18,Virement,30
+C1143,France,Normandie,Artisan,Inconnu,4,2011-11-02,Virement,30
+C1144,France,Île-de-France,Artisan,Plomberie et chauffage,8,2017-06-12,Virement,60
+C1145,France,Hauts-de-France,Entreprise,Maçonnerie,23,2025-06-22,Virement,45
+C1146,Belgique,Wallonie,Artisan,Menuiserie,2,2022-10-14,Virement,30
+C1147,France,Grand Est,Artisan,Menuiserie,4,2024-01-24,Virement,30
+C1148,France,Normandie,Artisan,Menuiserie,1,2011-04-16,Virement,45
+C1149,France,Grand Est,Artisan,Peinture et finitions,9,2013-12-03,Chèque,45
+C1150,Belgique,Wallonie,Artisan,Toiture,4,2014-03-25,Virement,60
+C1151,France,Hauts-de-France,Artisan,Peinture et finitions,2,2025-11-23,Chèque,45
+C1152,Belgique,Wallonie,Artisan,Menuiserie,4,2025-04-08,Virement,30
+C1153,France,Grand Est,Entreprise,Maçonnerie,64,2025-02-05,Virement,30
+C1154,France,Île-de-France,Artisan,Maçonnerie,1,2022-03-14,Carte,30
+C1155,France,Île-de-France,Artisan,Maçonnerie,4,2016-07-19,Virement,60
+C1156,France,Normandie,Artisan,Électricité,8,2013-03-17,Chèque,30
+C1157,France,Grand Est,Artisan,Maçonnerie,1,2013-02-28,Virement,45
+C1158,France,Hauts-de-France,Entreprise,Maçonnerie,62,2023-02-07,Virement,30
+C1159,Belgique,Flandre,Artisan,Électricité,9,2018-02-22,Virement,45
+C1160,France,Normandie,Entreprise,Électricité,32,2026-07-01,Virement,30
+C1161,France,Hauts-de-France,Entreprise,Plomberie et chauffage,30,2025-09-19,Prélèvement,30
+C1162,France,Hauts-de-France,Artisan,Toiture,7,2011-05-17,Virement,30
+C1163,France,Hauts-de-France,Collectivité,Collectivité publique,34,2022-09-17,Virement,30
+C1164,France,Grand Est,Artisan,Plomberie et chauffage,5,2008-07-18,Chèque,30
+C1165,France,Grand Est,Artisan,Toiture,9,2017-02-22,Carte,45
+C1166,Belgique,Wallonie,Artisan,Menuiserie,7,2009-03-12,Virement,30
+C1167,France,Normandie,Artisan,Menuiserie,8,2022-07-11,Virement,45
+C1168,Belgique,Bruxelles-Capitale,Entreprise,Maçonnerie,15,2011-02-26,Virement,60
+C1169,France,Île-de-France,Artisan,Plomberie et chauffage,8,2026-03-07,Virement,60
+C1170,Belgique,Wallonie,Artisan,Maçonnerie,1,2020-07-19,Virement,45
+C1171,Belgique,Wallonie,Artisan,Menuiserie,9,2019-08-26,Prélèvement,45
+C1172,France,Hauts-de-France,Entreprise,Maçonnerie,69,2009-07-16,Chèque,30
+C1173,Belgique,Bruxelles-Capitale,Entreprise,Aménagement extérieur,13,2025-08-27,Virement,45
+C1174,Belgique,Wallonie,Collectivité,Collectivité publique,59,2022-02-14,Virement,30
+C1175,France,Grand Est,Entreprise,Peinture et finitions,36,2021-09-28,Prélèvement,30
+C1176,Belgique,Wallonie,Entreprise,Toiture,28,2023-09-01,Virement,30
+C1177,France,Grand Est,Artisan,Maçonnerie,8,2016-10-19,Virement,60
+C1178,France,Normandie,Entreprise,Maçonnerie,15,2010-04-14,Carte,45
+C1179,Belgique,Flandre,Entreprise,Maçonnerie,14,2020-07-25,Virement,30
+C1180,France,Île-de-France,Artisan,Maçonnerie,6,2018-07-05,Carte,30
+C1181,France,Hauts-de-France,Artisan,Menuiserie,9,2016-03-08,Virement,30
+C1182,Belgique,Wallonie,Artisan,Maçonnerie,6,2011-05-04,Virement,45
+C1183,France,Hauts-de-France,Entreprise,Électricité,63,2009-04-08,Virement,30
+C1184,France,Normandie,Artisan,Plomberie et chauffage,8,2025-05-04,Virement,30
+C1185,France,Hauts-de-France,Entreprise,Électricité,31,2021-07-04,Prélèvement,30
+C1186,France,Hauts-de-France,Entreprise,Aménagement extérieur,47,2025-09-04,Prélèvement,60
+C1187,France,Normandie,Collectivité,Collectivité publique,34,2026-01-28,Virement,30
+C1188,France,Hauts-de-France,Artisan,Aménagement extérieur,9,2018-11-13,Virement,30
+C1189,France,Grand Est,Artisan,Électricité,8,2010-01-11,Virement,30
+C1190,France,Normandie,Artisan,Peinture et finitions,6,2013-01-31,Virement,30
+C1191,France,Île-de-France,Artisan,Maçonnerie,5,2011-04-26,Carte,30
+C1192,Belgique,Flandre,Entreprise,Menuiserie,43,2023-02-26,Virement,60
+C1193,France,Île-de-France,Artisan,Électricité,5,2021-04-25,Chèque,30
+C1194,France,Hauts-de-France,Artisan,Menuiserie,6,2021-07-28,Prélèvement,30
+C1195,Belgique,Flandre,Artisan,Maçonnerie,2,2014-06-09,Prélèvement,30
+C1196,Belgique,Wallonie,Artisan,Toiture,8,2009-10-14,Carte,30
+C1197,Belgique,Wallonie,Entreprise,Toiture,44,2018-12-18,Virement,60
+C1198,France,Normandie,Entreprise,Menuiserie,16,2009-07-27,Virement,30
+C1199,France,Hauts-de-France,Artisan,Électricité,9,2019-05-10,Chèque,45
+C1200,France,Grand Est,Entreprise,Inconnu,16,2016-01-09,Virement,45
