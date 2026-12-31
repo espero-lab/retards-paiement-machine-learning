@@ -1,6 +1,7 @@
 """Noter chaque entraînement dans MLflow."""
 import mlflow
 import pandas as pd
+from mlflow import MlflowClient
 
 from retards.donnees import charger
 from retards.modele import REGLAGES, entrainer, noter
@@ -33,3 +34,11 @@ def essayer(au, mois_d_histoire=None, **reglages):
         mlflow.log_metrics(notes)
         info = mlflow.lightgbm.log_model(modele, name="modele", registered_model_name=NOM)
     return notes, info.registered_model_version
+
+
+def mettre_en_service(version):
+    MlflowClient().set_registered_model_alias(NOM, "en-service", version)
+
+
+def en_service():
+    return mlflow.lightgbm.load_model(f"models:/{NOM}@en-service")
