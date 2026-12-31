@@ -18,3 +18,16 @@ Un négociant en matériaux de construction vend à crédit, en France et en Bel
 | 06-segmentation | Groupes de clients | `socle-segmentation` |
 
 Les tests : `uv run pytest`. Les factures de 2026 forment le jeu de test : le socle ne les ouvre pas.
+
+## Du notebook au modèle en service
+
+| Fichier de `retards/` | Rôle |
+|---|---|
+| donnees.py, variables.py | Ce qu'on savait un jour donné, et les variables du modèle |
+| modele.py, suivi.py | Entraîner, noter, garder chaque essai dans MLflow |
+| publier.py, api.py, raisons.py | Livrer le modèle, répondre avec un score et ses raisons |
+| surveiller.py, reentrainer.py | Mesurer la dérive, puis remplacer le modèle si le nouveau rapporte plus |
+| lundi.py | La liste des factures à relancer |
+
+Chaque mois : `uv run python -m retards.reentrainer 2027-06-30`. Chaque lundi : `uv run python -m retards.lundi 2027-06-07`.
+Le modèle en service : `docker build -t retards .` puis `docker run -p 8000:8000 retards`.

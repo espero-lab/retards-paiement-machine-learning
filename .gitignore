@@ -13,3 +13,6 @@ mlflow.db
 mlruns/
 service/
 rapports/
+
+# Listes de relances (données de clients)
+a-relancer-*.csv
