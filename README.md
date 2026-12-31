@@ -29,5 +29,14 @@ Les tests : `uv run pytest`. Les factures de 2026 forment le jeu de test : le so
 | surveiller.py, reentrainer.py | Mesurer la dérive, puis remplacer le modèle si le nouveau rapporte plus |
 | lundi.py | La liste des factures à relancer |
 
+La première fois, on entraîne un modèle et on le met en service, dans `uv run python` :
+
+```python
+from retards import publier, suivi
+notes, version = suivi.essayer("2026-12-31")
+suivi.mettre_en_service(version)
+publier.publier(suivi.en_service(), "2026-12-31", version)
+```
+
 Chaque mois : `uv run python -m retards.reentrainer 2027-06-30`. Chaque lundi : `uv run python -m retards.lundi 2027-06-07`.
 Le modèle en service : `docker build -t retards .` puis `docker run -p 8000:8000 retards`.
