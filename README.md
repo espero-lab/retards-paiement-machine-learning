@@ -2,6 +2,23 @@
 
 Un négociant en matériaux de construction vend à crédit, en France et en Belgique. À partir de ses factures (fictives), on explore les retards, on entraîne un premier modèle qui signale les factures à risque, et on regroupe les clients selon leurs habitudes.
 
+## La question et le résultat
+
+Le jour où une facture part, quel est le risque qu'elle soit payée avec plus de 30 jours de retard ?
+
+- D'octobre à décembre 2026, sur des factures jamais vues : 0,89 d'AUC.
+- Gain estimé : 3,21 euros par facture (12 euros l'appel, 60 euros par retard évité).
+
+## Vérifier en deux commandes
+
+`uv sync` puis `uv run pytest` : le modèle est entraîné, et son score contrôlé.
+
+## Les limites
+
+- Les données sont fictives.
+- En mars 2027, le modèle annonçait 13 % de retards : il y en a eu 27 %. Il faut le surveiller.
+- Une personne décide de chaque appel.
+
 ## Lancer le projet
 
 1. Installer [uv](https://docs.astral.sh/uv/), puis dans ce dossier : `uv sync`
