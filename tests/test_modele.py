@@ -12,6 +12,16 @@ from retards.variables import calculer
 AU = "2026-12-31"
 
 
+@pytest.fixture(scope="module")
+def essai():
+    apprentissage, recent = decouper(preparer(AU))
+    return entrainer(apprentissage), recent
+
+
+def test_score_minimum(essai):
+    assert noter(*essai)["auc"] > 0.85
+
+
 def test_l_api_repond_comme_le_modele(essai, tmp_path, monkeypatch):
     modele, _ = essai
     publier.publier(modele, AU, 0, tmp_path / "service")
