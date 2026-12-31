@@ -3,6 +3,8 @@ import numpy as np
 import pandas as pd
 
 from retards.donnees import charger
+from retards.modele import noter
+from retards.suivi import preparer
 from retards.variables import COLONNES, calculer
 
 
@@ -27,3 +29,13 @@ def derive(mois):
     actuel, avant = f[periode == mois], f[periode == mois - 12]
     indices = {c: ecart(avant[c], actuel[c]) for c in COLONNES}
     return pd.Series(indices).sort_values(ascending=False).round(3)
+
+
+def performance(modele, au, depuis="2027-01"):
+    f = preparer(au)
+    f = f[f["date_facture"] >= depuis]
+    lignes = {}
+    for mois, g in f.groupby(f["date_facture"].dt.to_period("M")):
+        if len(g) >= 300:
+            lignes[str(mois)] = noter(modele, g)
+    return pd.DataFrame(lignes).T
