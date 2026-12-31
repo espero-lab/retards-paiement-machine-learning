@@ -13,7 +13,7 @@ CATEGORIES = {
     "mois_echeance": list(range(1, 13)),
 }
 COLONNES = NOMBRES + list(CATEGORIES)
-DELAI = pd.Timedelta(days=3)
+DELAI = pd.Timedelta(days=30)
 
 
 def historique(factures):
